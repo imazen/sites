@@ -42,7 +42,7 @@
   "devDependencies": {
     "gray-matter": "^4.0.3",
     "html-escaper": "^3.0.3",
-    "openai": "^3",
+    "openai": "^7",
     "prettier": "^2.8.7",
     "prettier-plugin-astro": "^0.8.0",
     "tsx": "^4.19.2"
