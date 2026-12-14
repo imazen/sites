@@ -33,7 +33,7 @@
     "astro-i18next": "^1.0.0-beta.21",
     "execa": "9.5.1",
     "he": "^1.2.0",
-    "i18next-locize-backend": "^6.2.1",
+    "i18next-locize-backend": "^9.0.2",
     "linebreak": "^1.1.0",
     "preact": "^10.7.3",
     "react": "^18.1.0",
