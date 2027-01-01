@@ -1,12 +1,12 @@
 {
  "siteTitleSuffix": " - srcset.tips",
- "siteTitleName": "Reference and tips for srcset",
- "skipToContentText": "Skip to content",
- "editPage": "Edit this page",
- "joinCommunity": "Join our community",
+ "siteTitleName": "srcset Reference and Tips",
+ "skipToContentText": "Skip to Content",
+ "editPage": "Edit this Page",
+ "joinCommunity": "Join our Community",
  "footerLicense": "This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License",
- "translatedContentDisclaimer": "If you encounter any issues, please let us know. Our translation tool is not yet fully autonomous, but we welcome feedback and advice!",
- "reportIssue": "Contact us on Github",
- "sidebarTitle": "Topics",
+ "translatedContentDisclaimer": "If you encounter any issues, please let us know. Our translation is not yet perfect, but we are incorporating feedback, so feel free to share any tips!",
+ "reportIssue": "Contact on Github",
+ "sidebarTitle": "Topic",
  "communitySidebarTitle": "Community"
 }
