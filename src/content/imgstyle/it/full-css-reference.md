@@ -1,13 +1,14 @@
 ---
-taskInputHash: 8730696d1ed3fe29
+taskInputHash: 7bc16c5f20698c70
 title: Riferimento completo CSS
 description: 'Riferimento completo CSS per effetti, con esempi'
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: it
 ---
-Ecco un riferimento completo sugli effetti e bordi CSS che puoi applicare alle immagini, insieme a esempi per ciascuno:
-1. **Bordo:** Aggiunge un bordo intorno all'immagine.
+Ecco un riferimento completo degli effetti CSS e dei bordi che puoi applicare alle immagini, insieme a esempi per ciascuno:
+
+1. **Border:** Aggiunge un bordo attorno all'immagine.
 
 ```css
 img {
@@ -15,8 +16,7 @@ img {
 }
 ```
 
-
-2. **Ombra:** Aggiunge un'ombra intorno all'immagine.
+2. **Box Shadow:** Aggiunge un'ombra attorno all'immagine.
 
 ```css
 img {
@@ -24,8 +24,7 @@ img {
 }
 ```
 
-
-3. **Opacità:** Regola la trasparenza dell'immagine.
+3. **Opacity:** Regola la trasparenza dell'immagine.
 
 ```css
 img {
@@ -33,8 +32,7 @@ img {
 }
 ```
 
-
-4. **Scala di Grigi:** Converte l'immagine in scala di grigi.
+4. **Grayscale:** Converte l'immagine in scala di grigi.
 
 ```css
 img {
@@ -42,8 +40,7 @@ img {
 }
 ```
 
-
-5. **Seppia:** Applica un effetto seppia all'immagine.
+5. **Sepia:** Applica un effetto seppia all'immagine.
 
 ```css
 img {
@@ -51,8 +48,7 @@ img {
 }
 ```
 
-
-6. **Sfocatura:** Sfoca l'immagine.
+6. **Blur:** Sfoca l'immagine.
 
 ```css
 img {
@@ -60,8 +56,7 @@ img {
 }
 ```
 
-
-7. **Luminosità:** Regola la luminosità dell'immagine.
+7. **Brightness:** Regola la luminosità dell'immagine.
 
 ```css
 img {
@@ -69,8 +64,7 @@ img {
 }
 ```
 
-
-8. **Contrasto:** Regola il contrasto dell'immagine.
+8. **Contrast:** Regola il contrasto dell'immagine.
 
 ```css
 img {
@@ -78,8 +72,7 @@ img {
 }
 ```
 
-
-9. **Rotazione Tinta:** Ruota la tinta dell'immagine.
+9. **Hue Rotate:** Ruota la tonalità dell'immagine.
 
 ```css
 img {
@@ -87,8 +80,7 @@ img {
 }
 ```
 
-
-10. **Inverti:** Inverte i colori dell'immagine.
+10. **Invert:** Inverta i colori dell'immagine.
 
 ```css
 img {
@@ -96,8 +88,7 @@ img {
 }
 ```
 
-
-11. **Saturazione:** Regola la saturazione dell'immagine.
+11. **Saturate:** Regola la saturazione dell'immagine.
 
 ```css
 img {
@@ -105,8 +96,7 @@ img {
 }
 ```
 
-
-12. **Seppia:** Applica un effetto seppia all'immagine.
+12. **Sepia:** Applica un effetto seppia all'immagine.
 
 ```css
 img {
@@ -114,8 +104,7 @@ img {
 }
 ```
 
-
-13. **Ombra Drop:** Aggiunge un effetto ombra drop all'immagine.
+13. **Drop-Shadow:** Aggiunge un effetto ombra discendente all'immagine.
 
 ```css
 img {
@@ -123,8 +112,7 @@ img {
 }
 ```
 
-
-14. **Transizione:** Aggiunge un effetto di transizione all'immagine.
+14. **Transition:** Aggiunge un effetto di transizione all'immagine.
 
 ```css
 img {
@@ -135,8 +123,7 @@ img:hover {
 }
 ```
 
-
-15. **Animazione:** Aggiunge un effetto animazione all'immagine.
+15. **Animation:** Aggiunge un effetto di animazione all'immagine.
 
 ```css
 @keyframes slidein {
@@ -152,6 +139,4 @@ img {
 }
 ```
 
-
-
-Questi sono solo alcuni esempi dei molti effetti e bordi CSS che puoi applicare alle immagini. Sperimenta con diversi stili per creare design unici e accattivanti!
+Questi sono solo alcuni esempi dei molti effetti CSS e bordi che puoi applicare alle immagini. Sperimenta con stili diversi per creare design unici e accattivanti!

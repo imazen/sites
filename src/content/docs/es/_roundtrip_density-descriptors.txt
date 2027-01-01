@@ -1,22 +1,22 @@
 ---
-taskInputHash: f0abfb3c0a6b54fd
+taskInputHash: 604e45e82c1c2d41
 title: Density Descriptors and Srcset
 description: Examples of using density descriptors in `srcset`
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Srcset with density descriptors offers a simple and effective method to deliver the most appropriate image to each user's device, improving performance and user experience. This guide will take you through the essential aspects of using srcset with density descriptors and provide markup examples for your convenience.
+Srcset with density descriptors provides a simple and effective method to deliver the most suitable image for each user's device, improving performance and user experience. This guide will walk you through the essentials of using srcset with density descriptors and provide markup examples for your convenience.
 
 ## What is Srcset with Density Descriptors?
 
-Srcset is an HTML attribute designed to allow you to specify multiple image sources for a single `<img>` element. The density descriptors (`x`) are used alongside srcset to provide images of different resolutions according to the pixel density of the user's screen.
+Srcset is an HTML attribute designed to allow you to specify multiple image sources for a single `<img>` element. Density descriptors (`x`) are used in conjunction with srcset to offer images of different resolutions based on the pixel density of the user's screen.
 
 ## When to Use Srcset with Density Descriptors
 
-Using srcset with density descriptors is particularly useful when you want to:
+Using srcset with density descriptors is especially useful when you want to:
 1. Serve high-resolution images to high DPI screens (e.g., Retina displays) while providing lower resolution images to standard screens.
-2. Improve page performance by delivering the most appropriate image size to each user's device.
+2. Improve page performance by delivering the most appropriate image size for each user's device.
 
 ## Implementing Srcset with Density Descriptors
 
@@ -35,14 +35,14 @@ Here is an example of how to implement srcset with density descriptors in your m
      alt="An example image">
 ```
 
-This markup example includes:
+This example of markup includes:
 - **src**: The default image source, shown if the browser does not support srcset.
-- **srcset**: The list of image sources and their density descriptors (1x, 2x, 3x). The browser will choose the most appropriate image based on the user's screen.
+- **srcset**: The list of image sources and their density descriptors (1x, 2x, 3x). The browser will choose the most suitable image based on the user's screen.
 - **alt**: A description of the image for accessibility purposes.
 
-And that's it! You have successfully implemented srcset with density descriptors, enhancing your website's performance and user experience.
+And that's it! You have successfully implemented srcset with density descriptors, enhancing the performance and user experience of your website.
 
-{{No mistakes found in the translation. The translation preserves technical terminology and is contextually appropriate.}}
+{{No mistakes or clumsy phrasing were found in the translation.}}
 =====================
 
 Content prompt used: 

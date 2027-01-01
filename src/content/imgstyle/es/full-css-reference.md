@@ -1,9 +1,12 @@
 ---
-taskInputHash: 6e320066a2196d78
-title: Referencia completa de CSS
+taskInputHash: 14e03e716e0bea72
+title: >-
+  También traduce cuidadosamente el título y la descripción del artículo; no
+  uses & o < o >
+   Referencia completa de CSS
 description: 'Referencia completa de CSS para efectos, con ejemplos'
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: es
 ---
 Aquí tienes una referencia completa de efectos y bordes CSS que puedes aplicar a imágenes, junto con ejemplos para cada uno:
@@ -72,7 +75,7 @@ img {
 }
 ```
 
-9. **Rotar Matiz:** Rota el matiz de la imagen.
+9. **Rotación de Tono:** Rota el tono de la imagen.
 
 ```css
 img {
@@ -88,7 +91,7 @@ img {
 }
 ```
 
-11. **Saturar:** Ajusta la saturación de la imagen.
+11. **Saturación:** Ajusta la saturación de la imagen.
 
 ```css
 img {
@@ -139,4 +142,4 @@ img {
 }
 ```
 
-Estos son solo algunos ejemplos de los muchos efectos y bordes CSS que puedes aplicar a las imágenes. ¡Experimenta con diferentes estilos para crear diseños únicos y llamativos!
+¡Estos son solo algunos ejemplos de los muchos efectos y bordes CSS que puedes aplicar a las imágenes! Experimenta con diferentes estilos para crear diseños únicos y llamativos.

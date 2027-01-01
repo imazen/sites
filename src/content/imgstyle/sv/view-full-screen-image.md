@@ -1,17 +1,17 @@
 ---
-taskInputHash: 2b7961010cc65edd
-title: Lägg till tryck för att visa bild i helskärm i ett galleri
+taskInputHash: 8fafbd397da221ec
+title: Lägg till tryck för att se fullskärmsbild i ett galleri
 description: >-
-  Hur man lägger till ett alternativ för att trycka för att visa bild i helskärm
-  i ett galleri
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+  Hur du lägger till ett alternativ för tryck för att se fullskärmsbild i ett
+  galleri
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: sv
 ---
-För att lägga till ett alternativ "Tryck för att visa bild i helskärm" i ett galleri kan du använda JavaScript och CSS för att skapa ett överlägg som visar bilden i helskärmsläge när användaren trycker på den.
+För att lägga till ett alternativ "Tryck för att se fullskärmsbild" till ett galleri kan du använda JavaScript och CSS för att skapa en overlay som visar bilden i fullskärmsläge när användaren trycker på den.
 
 Här är en grundläggande metod du kan använda:
-1. Skapa först en behållare för ditt galleri och lägg till alla bilder du vill visa.
+1. Först, skapa en behållare för ditt galleri och lägg till alla bilder du vill visa.
 
 ```html
 <div class="gallery">
@@ -23,7 +23,7 @@ Här är en grundläggande metod du kan använda:
 ```
 
 
-2. Lägg sedan till lite CSS för att styla galleriet och bilderna.
+2. Nästa steg är att lägga till lite CSS för att styla galleriet och bilderna.
 
 ```css
 .gallery {
@@ -39,7 +39,7 @@ Här är en grundläggande metod du kan använda:
 ```
 
 
-3. Lägg nu till en klick-händelsehanterare till varje bild med JavaScript. När användaren klickar på en bild, kommer JavaScript att skapa ett överlägg och visa bilden i helskärmsläge.
+3. Nu, lägg till en klickhändelselyssnare till varje bild med JavaScript. När användaren klickar på en bild, kommer JavaScript att skapa en overlay och visa bilden i fullskärmsläge.
 
 ```javascript
 const gallery = document.querySelector('.gallery');
@@ -47,7 +47,7 @@ const images = gallery.querySelectorAll('img');
 
 images.forEach((image) => {
   image.addEventListener('click', () => {
-    // skapa överlägg
+    // skapa overlay
     const overlay = document.createElement('div');
     overlay.classList.add('overlay');
     
@@ -56,17 +56,17 @@ images.forEach((image) => {
     fullScreenImage.src = image.src;
     fullScreenImage.classList.add('full-screen-image');
     
-    // lägg till bildelement till överlägg
+    // lägg till bildelement till overlay
     overlay.appendChild(fullScreenImage);
     
-    // lägg till överlägg på sidan
+    // lägg till overlay på sidan
     document.body.appendChild(overlay);
   });
 });
 ```
 
 
-4. Slutligen, lägg till lite CSS för att styla överlägget och bilden i helskärmsläge.
+4. Slutligen, lägg till lite CSS för att styla overlayen och fullskärmsbilden.
 
 ```css
 .overlay {
@@ -90,4 +90,4 @@ images.forEach((image) => {
 
 
 
-Med dessa steg, bör du nu ha ett galleri som tillåter användare att visa bilder i helskärmsläge genom att trycka på dem.
+Med dessa steg bör du nu ha ett galleri som tillåter användare att se bilder i fullskärmsläge genom att trycka på dem.

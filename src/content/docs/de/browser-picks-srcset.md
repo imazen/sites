@@ -1,14 +1,14 @@
 ---
-taskInputHash: 3cf5b3ab39ae8310
-title: Wie der Browser wählt
-description: Wie der Browser zwischen den im srcset-Attribut aufgelisteten Bildern wählt
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: 5550cedb50a40eaf
+title: Wie der Browser auswählt
+description: Wie der Browser zwischen Bildern im `srcset`-Attribut auswählt
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: de
 ---
-Wie wählt der Browser zwischen den im `srcset`-Attribut aufgelisteten Bildern? Hier ist eine Schritt-für-Schritt-Anleitung mit Beispielen sowohl für Breiten- als auch für Dichtespezifikationen und wie der Browser basierend auf Gerät und Viewport entscheidet.
+Wie wählt der Browser zwischen den im `srcset`-Attribut aufgeführten Bildern? Hier ist eine Schritt-für-Schritt-Erklärung mit Beispielen für sowohl Breiten- als auch Dichteangaben und wie der Browser basierend auf Gerät und Ansicht entscheidet.
 
-- Beim Verwenden des `srcset`-Attributs in HTML verwendet der Browser eine Reihe von Regeln, um das am besten geeignete Bild aus einer Liste bereitgestellter Quellen auszuwählen. Diese Regeln hängen sowohl von den Anzeigeeigenschaften des Geräts (Auflösung, Pixeldichte) als auch von der Viewport-Größe ab. Das `srcset`-Attribut ermöglicht es Ihnen, verschiedene Bilder basierend auf der Breite (mit dem `w`-Deskriptor) oder der Pixeldichte (mit dem `x`-Deskriptor) anzugeben. Lassen Sie uns jeden Fall mit Beispielen durchgehen.
+- Bei der Verwendung des `srcset`-Attributs in HTML nutzt der Browser eine Reihe von Regeln, um das passendste Bild aus einer Liste bereitgestellter Quellen auszuwählen. Diese Regeln hängen sowohl von den Anzeigeeigenschaften des Geräts (Auflösung, Pixeldichte) als auch von der Ansichtsgröße ab. Das `srcset`-Attribut ermöglicht es, verschiedene Bilder basierend auf der Breite (mit dem `w`-Deskriptor) oder der Pixeldichte (mit dem `x`-Deskriptor) zu spezifizieren. Lassen Sie uns jeden Fall mit Beispielen durchgehen.
 
 1\. Breiten-Deskriptor (`w`):
 
@@ -20,9 +20,9 @@ Angenommen, wir haben das folgende `srcset`-Attribut:
 
 ```
 
-Der Browser befolgt diese Schritte:
+Der Browser wird diese Schritte befolgen:
 
-a. Bestimmen Sie den DPR (Device Pixel Ratio) des Geräts. Zum Beispiel hat ein Standarddisplay einen DPR von 1, während ein hochauflösendes (Retina) Display einen DPR von 2 oder höher hat.
+a. Bestimmen Sie den DPR (Device Pixel Ratio) des Geräts. Beispielsweise hat ein Standardbildschirm einen DPR von 1, während ein hochauflösender (Retina) Bildschirm einen DPR von 2 oder höher hat.
 
 b. Berechnen Sie die effektive Breite für jedes Bild im `srcset`. Multiplizieren Sie den Breiten-Deskriptor mit dem DPR. Für ein Gerät mit einem DPR von 1:
 
@@ -32,7 +32,7 @@ b. Berechnen Sie die effektive Breite für jedes Bild im `srcset`. Multipliziere
 
 - example-large.jpg: 1600 \* 1 = 1600px
 
-c. Vergleichen Sie die effektiven Breiten mit der Viewport-Breite. Angenommen, die Viewport-Breite beträgt 420px. Der Browser wählt das kleinste Bild mit einer effektiven Breite, die größer oder gleich der Viewport-Breite ist. In diesem Fall wählt er `example-medium.jpg`.
+c. Vergleichen Sie die effektiven Breiten mit der Ansichtsbreite. Nehmen wir an, die Ansichtsbreite beträgt 420px. Der Browser wählt das kleinste Bild mit einer effektiven Breite, die größer oder gleich der Ansichtsbreite ist. In diesem Fall wird `example-medium.jpg` ausgewählt.
 
 1\. Pixeldichte-Deskriptor (`x`):
 
@@ -44,9 +44,9 @@ Angenommen, wir haben das folgende `srcset`-Attribut:
 
 ```
 
-Der Browser befolgt diese Schritte:
+Der Browser wird diese Schritte befolgen:
 
-a. Bestimmen Sie den DPR (Device Pixel Ratio) des Geräts. Zum Beispiel hat ein Standarddisplay einen DPR von 1, während ein hochauflösendes (Retina) Display einen DPR von 2 oder höher hat.
+a. Bestimmen Sie den DPR (Device Pixel Ratio) des Geräts. Beispielsweise hat ein Standardbildschirm einen DPR von 1, während ein hochauflösender (Retina) Bildschirm einen DPR von 2 oder höher hat.
 
 b. Vergleichen Sie den DPR des Geräts mit den `x`-Deskriptoren im `srcset`. In diesem Fall haben wir drei Bilder mit den folgenden Deskriptoren:
 
@@ -56,9 +56,9 @@ b. Vergleichen Sie den DPR des Geräts mit den `x`-Deskriptoren im `srcset`. In 
 
 - example-3x.jpg: 3x
 
-c. Wählen Sie das Bild mit dem `x`-Deskriptor, das dem DPR des Geräts am nächsten kommt. Für ein Gerät mit einem DPR von 1 wählt der Browser `example-1x.jpg`. Für ein Gerät mit einem DPR von 2 wählt er `example-2x.jpg` und so weiter.
+c. Wählen Sie das Bild mit dem `x`-Deskriptor, das dem DPR des Geräts am nächsten kommt. Für ein Gerät mit einem DPR von 1 wird der Browser `example-1x.jpg` auswählen. Für ein Gerät mit einem DPR von 2 wird er `example-2x.jpg` wählen, und so weiter.
 
-Es ist wichtig zu beachten, dass Sie das `sizes`-Attribut in Kombination mit dem `srcset`-Attribut verwenden können, um mehr Informationen darüber bereitzustellen, wie das Bild bei unterschiedlichen Viewport-Breiten angezeigt wird. Dies ist besonders nützlich, wenn der Breiten-Deskriptor (`w`) verwendet wird. Hier ist ein Beispiel:
+Es ist wichtig zu beachten, dass Sie das `sizes`-Attribut in Kombination mit dem `srcset`-Attribut verwenden können, um mehr Informationen darüber bereitzustellen, wie das Bild bei verschiedenen Ansichtsbreiten angezeigt wird. Dies ist besonders nützlich, wenn Sie den Breiten-Deskriptor (`w`) verwenden. Hier ist ein Beispiel:
 
 ```html
 

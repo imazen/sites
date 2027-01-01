@@ -1,22 +1,20 @@
 ---
-taskInputHash: b82d6c266d485e86
-title: Translate the title and article description carefully; do not use & or < or >
-
-   Use width and height
+taskInputHash: ea82aeef3e494558
+title: Benefits of Using Width and Height Attributes in HTML Code
 description: Benefits of using width and height attributes in HTML code
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Why should you include width and height in HTML?
+Why should you set width and height in HTML?
 
-> It is recommended to use width and height attributes in HTML code for images because it helps the web browser to know the size of the image before it is fully loaded. This allows the browser to reserve the appropriate amount of space on the web page for the image, preventing content from jumping while the image loads.
+> It is recommended to set width and height attributes in the HTML code for images because it helps the web browser know the size of the image before it is fully loaded. This allows the browser to reserve the appropriate amount of space on the web page for the image, which prevents content from shifting while the image loads.
 > 
-> Furthermore, specifying width and height attributes for images can also help improve the overall performance of the web page. When a browser knows the size of an image in advance, it can more accurately calculate the amount of space needed to display the image and avoid unnecessary reflows or repaints of the content while it loads.
+> Furthermore, specifying width and height attributes for images can also help improve the overall performance of the web page. When a browser knows the size of an image in advance, it can more accurately compute the amount of space needed to display the image, and avoid unnecessary reflow or repainting of the content while loading.
 > 
 > In general, using width and height attributes in HTML code for images can enhance the user experience by making the content load faster and reducing visual glitches.
 
-{{Note: The original title and description could be more concise before translation.}}
+{{No issues or clumsy phrasing detected in the translation.}}
 =====================
 
 Content prompt used: 
@@ -29,8 +27,7 @@ Also carefully translate the title and description for the article; do not use &
 1. Use width and height
  2. Benefits of using width and height attributes in HTML code
 
-Metadata returnedTambién traduce cuidadosamente el título y la descripción del artículo; no uses & o < o >
-
+Metadata returnedTambién traduce cuidadosamente el título y la descripción del artículo; no uses & ni < ni >
 1. Usa ancho y alto
 2. Beneficios de usar atributos de ancho y alto en el código HTML 
 

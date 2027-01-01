@@ -1,40 +1,45 @@
+---
+taskInputHash: 24171bf894e95323
+title: Breakpoints and Images
+description: Why some (but not all) breakpoints matter for your images
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
 ### Context
 
-Small screens and large monitors require different layouts. For using `srcset` and `sizes`, we need to know when the layout changes.
+Small screens and large monitors require different layouts. For the purposes of `srcset` and `sizes`, we need to know when the layout changes.
 
-Web developers must decide what to shrink, hide, or move on smaller screens - or more commonly, what to enlarge, reveal, or add on larger screens. They also have very little information. Is the user on a tablet or a phone in landscape mode - or a small browser window?
+Web developers must decide what to shrink, hide, or move on small screens - or more commonly, what to expand, reveal, or add on large screens. They also have very little information at their disposal. Is the user on a tablet or a phone in landscape mode - or a small browser window?
 
-We must choose an arbitrary display window width where the layout changes. This is called a **breakpoint**. It's an arbitrary number of CSS pixels ([not device pixels](/en/pixels-not-pixels)). Polypane has an [excellent article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) on commonly used breakpoints.
+We need to choose an arbitrary viewport width where the layout changes. This is called a **breakpoint**. It's an arbitrary number of CSS pixels ([not device pixels](/fr/pixels-not-pixels)). Polypane has a [great article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) on commonly used breakpoints.
 
-Some images (like logos, icons, or buttons) may not be sensitive to layout changes caused by these breakpoints (and may be satisfied with [srcset density descriptors](/en/density-descriptors)).
+Some images (like logos, icons, or buttons) might be immune to layout changes caused by these breakpoints (and be fine using [srcset density descriptors](/fr/density-descriptors)).
 
-Main content images will be limited by the size of their container. Generally, the main content area of a page will be limited to a certain width on larger screens, a `max-width`, but on smaller screens, the main content area will fill the entire viewport.
+Images in the main content will be constrained by their container's size. Typically, the main content area of a page will be limited to a certain width on the largest screens, a `max-width`, but on small screens, the main content area will take up the full viewport.
 
-If you have more than one column at certain breakpoints, it will become harder to calculate effective sizing rules because the percentage of the viewport width that the image occupies will change.
+If you have more than one column at certain breakpoints, it will become more difficult to calculate the effective sizing rules, since the percentage of the viewport that the image occupies will change.
 
 ### The Easy Method
 
-That said, don't overcomplicate things. You will probably be very satisfied with the following approximation:
+That said, don't overcomplicate things. You'll probably do just fine with the following approximation:
 
-1. Up to what size does the main column (or image container) stop growing? Up to this display window width, we can use `100vw` for the image `sizes` attribute to indicate that the image occupies 100% of the viewport width.  
-2. What is the maximum width that this container reaches? We can define this as a fixed `width` for everything else.
+1. At what size does the main column (or the image container) stop growing? Up to this viewport width, we can use `100vw` for the image's `sizes` attribute to say that the image occupies 100% of the viewport width.  
+2. What is the maximum width that this container ever reaches? We can set this as a fixed `width` for everything else.
 
-If your answers to 1 were 700px and to 2 were 800px, you can use the following `sizes` attribute:
+If your answer to 1 was 700px and your answer to 2 was 800px, you can use the following `sizes` attribute:
 
 ```html
-<!-- These are CSS pixels, not device or image pixels. -->
+<!-- These are CSS pixels, not device pixels or image pixels. -->
 <img [...] sizes="(max-width: 700px) 100vw, 800px"  />
 ```
 
-> You would think the browser could handle all these calculations for us based on the CSS. Unfortunately, browsers are overly hasty in choosing an image URL *before* stylesheets are downloaded. Therefore, we need to do the calculations ourselves, and this serves them well if they're not perfect.
-
----
+> You might think that the browser could correctly handle all these calculations for us based on the CSS. Unfortunately, browsers are aggressively quick to choose an image URL *before* the stylesheets have been downloaded. So, we have to do the calculations ourselves, and it's well-deserved if we don't do them perfectly.
 
 Mistakes or Clumsy Phrasing:
-1. {{Note that "À quelle taille la colonne principale...?" may not be the clearest way to ask "Up to what size does the main column stop growing?" in the context of English sentence structures.}}
-2. {{"Polypane has an excellent article" should be rechecked for its specific relevance since the article is referenced for a future year, 2023, and the documentation is dated 2025.}}
-3. {{The phrase "they also have very little information" could be more specific: "developers usually have very little information."}}
-4. {{The term "main content images" might be better as "primary content images" to prevent confusion with other image types in a document.}}
+- {{ "At what size does the main column (or the image container) stop growing?" could be more clearly phrased as "What is the maximum size at which the main column (or image container) no longer increases in width?" }}
+- {{ "You might think that the browser could correctly handle all these calculations for us based on the CSS." The phrase "correctly handle all these calculations" is slightly casual and could be more technically concise. }}
+- {{ "It's well-deserved if we don't do them perfectly." is a bit slangy or informal; it could be rephrased as "It's understandable if our calculations aren't perfect." }}
 =====================
 
 Content prompt used: 
@@ -48,7 +53,7 @@ Also carefully translate the title and description for the article; do not use &
  2. Why some (but not all) breakpoints matter for your images
 
 Metadata returned1. Points de rupture et images
-2. Pourquoi certains points de rupture (mais pas tous) sont importants pour vos images 
+2. Pourquoi certains (mais pas tous) points de rupture comptent pour vos images 
 
 
 Roundtrip (isolated) prompt used: 

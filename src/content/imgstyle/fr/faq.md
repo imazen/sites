@@ -1,11 +1,11 @@
 ---
-taskInputHash: 712d4da47f0990b3
+taskInputHash: a56197031a8fa689
 title: FAQ
 description: >-
   Questions fréquemment posées concernant le style et la mise en page des images
   avec CSS
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: fr
 ---
 Voici quelques questions fréquemment posées concernant le style et la mise en page des images avec CSS :
@@ -39,7 +39,7 @@ div img {
 
 **3. Comment rendre une image responsive en CSS ?**
 
-Pour rendre une image responsive en CSS, vous pouvez utiliser la propriété `max-width: 100%` sur l'image. Cela garantira que l'image ne dépasse jamais la largeur de son conteneur. Par exemple :
+Pour rendre une image responsive en CSS, vous pouvez utiliser la propriété `max-width: 100%` sur l'image. Cela garantit que l'image ne dépasse jamais la largeur de son conteneur. Par exemple :
 
 ```css
 img {
@@ -59,9 +59,9 @@ img {
 }
 ``` 
 
-**5. Comment aligner les images côte à côte en CSS ?**
+**5. Comment aligner des images côte à côte en CSS ?**
 
-Pour aligner les images côte à côte en CSS, vous pouvez utiliser la propriété `display: inline-block` sur les images. Par exemple :
+Pour aligner des images côte à côte en CSS, vous pouvez utiliser la propriété `display: inline-block` sur les images. Par exemple :
 
 ```css
 img {
@@ -91,11 +91,11 @@ img {
 }
 ```
 
-Cela recadre l'image en un carré de 100x100 pixels à partir du coin supérieur gauche.
+Ceci recadre l'image en un carré de 100x100 pixels à partir du coin supérieur gauche. 
 
-**8. Comment ajouter un effet hover à une image en CSS ?**
+**8. Comment ajouter un effet de survol sur une image en CSS ?**
 
-Pour ajouter un effet hover à une image en CSS, vous pouvez utiliser la pseudo-classe `:hover`. Par exemple :
+Pour ajouter un effet de survol sur une image en CSS, vous pouvez utiliser la pseudo-classe `:hover`. Par exemple :
 
 ```css
 img {

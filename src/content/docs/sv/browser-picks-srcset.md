@@ -1,14 +1,14 @@
 ---
-taskInputHash: 44602845c231b598
+taskInputHash: c1073211ef9c897c
 title: Hur webbläsaren väljer
 description: Hur webbläsaren väljer mellan bilder som anges i srcset-attributet
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: sv
 ---
-Hur väljer webbläsaren mellan bilder som anges i `srcset`-attributet? Här är en steg-för-steg guide, med exempel för både bredd- och täthetspecifikationer, och hur webbläsaren bestämmer baserat på enheten och viewporten.
+Hur väljer webbläsaren mellan bilder som anges i `srcset`-attributet? Här är en steg-för-steg-guide med exempel för både bredd- och täthetsspecifikationer och hur webbläsaren bestämmer baserat på enhet och vyport.
 
-- När man använder `srcset`-attributet i HTML, använder webbläsaren en uppsättning regler för att välja den mest lämpliga bilden från en lista med källor. Dessa regler beror på både enhetens visningsegenskaper (upplösning, pixeltäthet) och viewportens storlek. `Srcset`-attributet låter dig specificera olika bilder baserat på bredd (med `w`-deskriptor) eller pixeltäthet (med `x`-deskriptor). Låt oss gå igenom varje fall med exempel.
+- När du använder `srcset`-attributet i HTML, använder webbläsaren en uppsättning regler för att välja den mest lämpliga bilden från en lista med källor som tillhandahålls. Dessa regler beror på både enhetens displayegenskaper (upplösning, pixeltäthet) och viewportens storlek. `srcset`-attributet låter dig specificera olika bilder baserade på bredd (med `w`-deskriptor) eller pixeltäthet (med `x`-deskriptor). Låt oss gå igenom varje fall med exempel.
 
 1\. Breddeskriptor (`w`):
 
@@ -22,9 +22,9 @@ Anta att vi har följande `srcset`-attribut:
 
 Webbläsaren följer dessa steg:
 
-a. Bestäm enhetens DPR (Device Pixel Ratio). Till exempel, en standarddisplay har en DPR på 1, medan en högupplöst (Retina) display har en DPR på 2 eller högre.
+a. Bestäm enhetens DPR (Device Pixel Ratio). Till exempel har en standarddisplay en DPR på 1, medan en högupplöst (Retina) display har en DPR på 2 eller högre.
 
-b. Beräkna den effektiva bredden för varje bild i `srcset`. Multiplicera bredddesköpriptorn med DPR. För en enhet med en DPR på 1:
+b. Beräkna den effektiva bredden för varje bild i `srcset`. Multiplicera breddeskriptor med DPR. För en enhet med en DPR på 1:
 
 - example-small.jpg: 400 \* 1 = 400px
 
@@ -32,9 +32,9 @@ b. Beräkna den effektiva bredden för varje bild i `srcset`. Multiplicera bredd
 
 - example-large.jpg: 1600 \* 1 = 1600px
 
-c. Jämför de effektiva bredderna med viewportens bredd. Anta att viewportens bredd är 420px. Webbläsaren väljer den minsta bilden med en effektiv bredd som är större än eller lika med viewportens bredd. I det här fallet kommer den att välja `example-medium.jpg`.
+c. Jämför de effektiva bredderna med viewportens bredd. Anta att viewportens bredd är 420px. Webbläsaren kommer att välja den minsta bilden med en effektiv bredd som är större än eller lika med viewportens bredd. I detta fall kommer den att välja `example-medium.jpg`.
 
-1\. Pixeltäthetseskriptor (`x`):
+1\. Pixeldensitetsdeskriptor (`x`):
 
 Anta att vi har följande `srcset`-attribut:
 
@@ -46,9 +46,9 @@ Anta att vi har följande `srcset`-attribut:
 
 Webbläsaren följer dessa steg:
 
-a. Bestäm enhetens DPR (Device Pixel Ratio). Till exempel, en standarddisplay har en DPR på 1, medan en högupplöst (Retina) display har en DPR på 2 eller högre.
+a. Bestäm enhetens DPR (Device Pixel Ratio). Till exempel har en standarddisplay en DPR på 1, medan en högupplöst (Retina) display har en DPR på 2 eller högre.
 
-b. Jämför enhetens DPR med `x`-deskriptorerna i `srcset`. I det här fallet har vi tre bilder med följande deskriptorer:
+b. Jämför enhetens DPR med `x`-deskriptorerna i `srcset`. I detta fall har vi tre bilder med följande deskriptorer:
 
 - example-1x.jpg: 1x
 
@@ -56,9 +56,9 @@ b. Jämför enhetens DPR med `x`-deskriptorerna i `srcset`. I det här fallet ha
 
 - example-3x.jpg: 3x
 
-c. Välj den bild med `x`-deskriptor som är närmast enhetens DPR. För en enhet med en DPR på 1 kommer webbläsaren att välja `example-1x.jpg`. För en enhet med en DPR på 2, kommer den att välja `example-2x.jpg`, och så vidare.
+c. Välj bilden med den `x`-deskriptor som ligger närmast enhetens DPR. För en enhet med en DPR på 1 kommer webbläsaren att välja `example-1x.jpg`. För en enhet med en DPR på 2 kommer den att välja `example-2x.jpg`, och så vidare.
 
-Det är viktigt att notera att du också kan använda `sizes`-attributet i kombination med `srcset`-attributet för att ge mer information om hur bilden kommer att visas vid olika viewportbredder. Detta är särskilt användbart när du använder bredddeskriptor (`w`). Här är ett exempel:
+Det är viktigt att notera att du även kan använda `sizes`-attributet i kombination med `srcset`-attributet för att ge mer information om hur bilden kommer att visas vid olika viewportbredder. Detta är särskilt användbart när du använder breddeskriptor (`w`). Här är ett exempel:
 
 ```html
 

@@ -1,8 +1,8 @@
 ---
 title: Width and density descriptors
 description: Examples of using width and density descriptors in `srcset`
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 Understanding width (w) and density (x) descriptors in `srcset`. Use examples and use Markdown.

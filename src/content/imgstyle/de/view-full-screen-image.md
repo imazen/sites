@@ -1,28 +1,29 @@
 ---
-taskInputHash: d5ca0404cbc86f8f
-title: Tippen zum Anzeigen des Vollbildbildes zu einer Galerie hinzufügen
+taskInputHash: 3af5993480e8c9f8
+title: Antippen zum Anzeigen des Vollbildbildes zu einer Galerie hinzufügen
 description: >-
-  Wie man eine Option zum Tippen und Anzeigen eines Vollbildbildes zu einer
+  Wie man eine Option "Antippen zum Anzeigen des Vollbildbildes" zu einer
   Galerie hinzufügt
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: de
 ---
-Um eine Option "Tippen zum Anzeigen des Vollbildbildes" zu einer Galerie hinzuzufügen, können Sie JavaScript und CSS verwenden, um ein Overlay zu erstellen, das das Bild im Vollbildmodus anzeigt, wenn der Benutzer darauf tippt.
+Um eine Option "Zum Anzeigen des Vollbilds antippen" zu einer Galerie hinzuzufügen, können Sie JavaScript und CSS verwenden, um ein Overlay zu erstellen, das das Bild im Vollbildmodus anzeigt, wenn der Benutzer darauf tippt.
 
 Hier ist ein grundlegender Ansatz, den Sie verwenden können:
-1. Erstellen Sie zunächst einen Container für Ihre Galerie und fügen Sie alle Bilder hinzu, die Sie anzeigen möchten.
+1. Erstellen Sie zuerst einen Container für Ihre Galerie und fügen Sie alle Bilder hinzu, die Sie anzeigen möchten.
 
 ```html
 <div class="gallery">
   <img src="image1.jpg">
   <img src="image2.jpg">
   <img src="image3.jpg">
-  <!-- hier mehr Bilder hinzufügen -->
+  <!-- weitere Bilder hier hinzufügen -->
 </div>
 ```
 
-2. Fügen Sie als nächstes etwas CSS hinzu, um die Galerie und die Bilder zu gestalten.
+
+2. Fügen Sie als Nächstes etwas CSS hinzu, um die Galerie und die Bilder zu gestalten.
 
 ```css
 .gallery {
@@ -37,7 +38,8 @@ Hier ist ein grundlegender Ansatz, den Sie verwenden können:
 }
 ```
 
-3. Fügen Sie jetzt einen Klick-Event-Listener für jedes Bild mithilfe von JavaScript hinzu. Wenn der Benutzer auf ein Bild klickt, erstellt das JavaScript ein Overlay und zeigt das Bild im Vollbildmodus an.
+
+3. Fügen Sie nun mit JavaScript einen Klick-Event-Listener zu jedem Bild hinzu. Wenn der Benutzer auf ein Bild klickt, erstellt das JavaScript ein Overlay und zeigt das Bild im Vollbildmodus an.
 
 ```javascript
 const gallery = document.querySelector('.gallery');
@@ -62,6 +64,7 @@ images.forEach((image) => {
   });
 });
 ```
+
 
 4. Fügen Sie schließlich etwas CSS hinzu, um das Overlay und das Vollbildbild zu gestalten.
 

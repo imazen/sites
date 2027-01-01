@@ -1,16 +1,16 @@
 ---
-taskInputHash: f23b160b17ef7728
-title: FAQ
-description: Vanliga frågor om styling och layout av bilder med CSS
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: 9c977207fe411eca
+title: Vanliga frågor
+description: Vanligt ställda frågor om formatering och layout av bilder med CSS
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: sv
 ---
-Några vanliga frågor relaterade till styling och layout av bilder med CSS inkluderar:
+Några vanliga frågor relaterade till formatering och layout av bilder med CSS inkluderar:
 
 **1. Hur ställer man in storleken på en bild i CSS?**
 
-För att ställa in storleken på en bild i CSS kan du använda egenskaperna `width` och `height`. Till exempel, för att ställa in bredden på en bild till 300 pixlar, kan du använda följande CSS-kod:
+För att ställa in storleken på en bild i CSS kan du använda egenskaperna `width` och `height`. Till exempel, för att sätta bredden på en bild till 300 pixlar, kan du använda följande CSS-kod:
 
 ```css
 img {
@@ -20,7 +20,7 @@ img {
 
 **2. Hur centrerar man en bild horisontellt och vertikalt med CSS?**
 
-För att centrera en bild horisontellt och vertikalt med CSS, kan du använda `display: flex` och `justify-content: center` samt `align-items: center` egenskaper på en container som håller bilden. Till exempel, för att centrera en bild inuti ett `div`-element, kan du använda följande CSS-kod:
+För att centrera en bild horisontellt och vertikalt med CSS kan du använda `display: flex` och `justify-content: center` och `align-items: center` på en container som håller bilden. Till exempel, för att centrera en bild inuti ett `div`-element, kan du använda följande CSS-kod:
 
 ```css
 div {
@@ -30,7 +30,7 @@ div {
 }
 
 div img {
-  /* Valfritt: ställ in en maximal bredd för bilden */
+  /* Valfritt: sätt en maximal bredd för bilden */
   max-width: 100%;
 }
 ```
@@ -48,7 +48,7 @@ img {
 
 **4. Hur lägger man till en kant eller skugga på en bild i CSS?**
 
-För att lägga till en kant eller skugga på en bild i CSS kan du använda egenskaperna `border` och `box-shadow`, respektive. Till exempel:
+För att lägga till en kant eller skugga på en bild i CSS kan du använda egenskaperna `border` och `box-shadow`. Till exempel:
 
 ```css
 img {
@@ -57,14 +57,14 @@ img {
 }
 ```
 
-**5. Hur ordnar man bilder sida vid sida med CSS?**
+**5. Hur placerar man bilder sida vid sida med CSS?**
 
-För att ordna bilder sida vid sida med CSS kan du använda egenskapen `display: inline-block` på bilderna. Till exempel:
+För att placera bilder sida vid sida med CSS kan du använda egenskapen `display: inline-block` på bilderna. Till exempel:
 
 ```css
 img {
   display: inline-block;
-  /* Valfritt: ställ in en marginal mellan bilderna */
+  /* Valfritt: sätt en marginal mellan bilderna */
   margin-right: 10px;
 }
 ```
@@ -89,20 +89,20 @@ img {
 }
 ```
 
-Detta kommer att beskära bilden till en 100x100 pixlars fyrkant från det övre vänstra hörnet.
+Detta kommer att beskära bilden till en 100x100 pixel fyrkant från det övre vänstra hörnet.
 
-**8. Hur lägger man till en hovringseffekt till en bild med CSS?**
+**8. Hur lägger man till en hoveffekt på en bild med CSS?**
 
-För att lägga till en hovringseffekt till en bild med CSS, kan du använda pseudo-klassen `:hover`. Till exempel:
+För att lägga till en hoveffekt på en bild med CSS kan du använda pseudo-klassen `:hover`. Till exempel:
 
 ```css
 img {
-  /* Ställ in bildens initiala tillstånd */
+  /* Sätt det initiala tillståndet för bilden */
   opacity: 0.8;
 }
 
 img:hover {
-  /* Ställ in bildens tillstånd när du hovrar över den */
+  /* Sätt tillståndet för bilden vid hovring */
   opacity: 1;
 }
 ```
@@ -117,11 +117,11 @@ img {
 }
 ```
 
-Detta kommer att lägga till en 10 pixlars marginal till höger om varje bild.
+Detta kommer att ge en 10 pixlars marginal till höger om varje bild.
 
 **10. Hur skapar man ett bildspel av bilder med CSS?**
 
-För att skapa ett bildspel av bilder med CSS kan du använda regeln `@keyframes` för att definiera animationen och egenskapen `animation` för att tillämpa den på bilderna. Till exempel:
+För att skapa ett bildspel av bilder med CSS kan du använda regeln `@keyframes` för att definiera animationen och egenskapen `animation` för att tillämpa det på bilderna. Till exempel:
 
 ```css
 @keyframes slideshow {
@@ -130,8 +130,8 @@ För att skapa ett bildspel av bilder med CSS kan du använda regeln `@keyframes
 }
 
 img {
-  /* Ställ in bildens initiala tillstånd */
+  /* Sätt det initiala tillståndet för bilderna */
   opacity: 0;
-  /* Ställ in animationens varaktighet och timing-funktion */
+  /* Sätt varaktigheten och tidsfunktionen för animationen */
   animation: slideshow
 ```

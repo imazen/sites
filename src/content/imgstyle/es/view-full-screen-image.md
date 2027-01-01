@@ -1,14 +1,14 @@
 ---
-taskInputHash: 7428b43f7b7c12aa
-title: Añadir toque para ver la imagen a pantalla completa a una galería
+taskInputHash: 28e6bef5b5258d12
+title: Añadir tap para ver imagen en pantalla completa a una galería
 description: >-
-  Cómo añadir una opción de tocar para ver la imagen a pantalla completa a una
+  Cómo añadir una opción de tap para ver imagen en pantalla completa a una
   galería
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: es
 ---
-Para añadir una opción de "Tocar para ver la imagen a pantalla completa" a una galería, puedes usar JavaScript y CSS para crear una superposición que muestre la imagen en modo pantalla completa cuando el usuario toque en ella.
+Para añadir una opción de "Tocar para ver la imagen en pantalla completa" a una galería, puedes usar JavaScript y CSS para crear una superposición que muestre la imagen en modo pantalla completa cuando el usuario toque sobre ella.
 
 Aquí tienes un enfoque básico que puedes usar:
 1. Primero, crea un contenedor para tu galería y añade todas las imágenes que quieres mostrar.
@@ -23,7 +23,7 @@ Aquí tienes un enfoque básico que puedes usar:
 ```
 
 
-2. A continuación, añade un poco de CSS para dar estilo a la galería y a las imágenes.
+2. A continuación, añade algo de CSS para estilizar la galería y las imágenes.
 
 ```css
 .gallery {
@@ -39,7 +39,7 @@ Aquí tienes un enfoque básico que puedes usar:
 ```
 
 
-3. Ahora, añade un listener de eventos de clic a cada imagen usando JavaScript. Cuando el usuario haga clic en una imagen, el JavaScript creará una superposición y mostrará la imagen en modo pantalla completa.
+3. Ahora, añade un detector de eventos de clic a cada imagen usando JavaScript. Cuando el usuario haga clic en una imagen, el JavaScript creará una superposición y mostrará la imagen en modo pantalla completa.
 
 ```javascript
 const gallery = document.querySelector('.gallery');
@@ -56,7 +56,7 @@ images.forEach((image) => {
     fullScreenImage.src = image.src;
     fullScreenImage.classList.add('full-screen-image');
     
-    // añadir elemento de imagen a superposición
+    // añadir elemento de imagen a la superposición
     overlay.appendChild(fullScreenImage);
     
     // añadir superposición a la página
@@ -66,7 +66,7 @@ images.forEach((image) => {
 ```
 
 
-4. Finalmente, añade un poco de CSS para dar estilo a la superposición y la imagen a pantalla completa.
+4. Finalmente, añade algo de CSS para estilizar la superposición y la imagen a pantalla completa.
 
 ```css
 .overlay {
@@ -90,4 +90,4 @@ images.forEach((image) => {
 
 
 
-Con estos pasos, ahora deberías tener una galería que permite a los usuarios ver imágenes en modo pantalla completa al tocarlas.
+Con estos pasos, ahora deberías tener una galería que permite a los usuarios ver las imágenes en modo pantalla completa al tocarlas.

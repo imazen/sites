@@ -1,14 +1,15 @@
 ---
-title: Add Tap to View Image Fullscreen to a Gallery
+taskInputHash: 28e6bef5b5258d12
+title: Add Tap to View Full-Screen Image to a Gallery
 description: >-
-  How to add a tap-to-view-image-fullscreen option to a gallery
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+  How to add an option to tap to view a full-screen image in a gallery
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-To add a "Tap to View Image Fullscreen" option to a gallery, you can use JavaScript and CSS to create an overlay that displays the image in full-screen mode when the user taps on it.
+To add a "Tap to view the image in full screen" option to a gallery, you can use JavaScript and CSS to create an overlay that displays the image in full-screen mode when the user taps on it.
 
-Here's a basic approach you can use:
+Here is a basic approach you can use:
 1. First, create a container for your gallery and add all the images you want to display.
 
 ```html
@@ -57,7 +58,7 @@ images.forEach((image) => {
     // add image element to overlay
     overlay.appendChild(fullScreenImage);
     
-    // add overlay to page
+    // add overlay to the page
     document.body.appendChild(overlay);
   });
 });
@@ -88,11 +89,9 @@ images.forEach((image) => {
 
 
 
-With these steps, you should now have a gallery that allows users to view images in full-screen mode by tapping on them. 
+With these steps, you should now have a gallery that allows users to view the images in full-screen mode when they tap on them.
 
-{{1. "Tocar" should be translated as "Tap" not "Click" since "tap" refers to touch devices. 
-2. The phrase "modo pantalla completa" translated as "full-screen mode" is correct, but depending on the technical context, a more specific term related to the platform (e.g., mobile vs. desktop) could be appropriate.
-3. There's no mention of functionality to close the overlay once opened, which could be foreseen as necessary to describe a useful implementation.}}
+[{{Note: The translation is accurate, and the phrasing is generally clear and consistent. No significant mistakes or clumsy grammar were found in the translation.}}]
 =====================
 
 Content prompt used: 
@@ -105,8 +104,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Add tap to view full-screen image to a gallery
  2. How to add a tap to view full-screen image option to a gallery
 
-Metadata returned1. Añadir toque para ver la imagen a pantalla completa a una galería
-2. Cómo añadir una opción de tocar para ver la imagen a pantalla completa a una galería 
+Metadata returned1. Añadir tap para ver imagen en pantalla completa a una galería  
+2. Cómo añadir una opción de tap para ver imagen en pantalla completa a una galería 
 
 
 Roundtrip (isolated) prompt used: 

@@ -1,23 +1,16 @@
 ---
-taskInputHash: e934c073c1613c26
-title: px ≠ pixels
-description: Device px ≠ browser px ≠ image px
-sidebar_sort_priority: 900
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
-lang: en
----
-### Device Pixels ≠ Browser px ≠ Image px
 
-Thanks to Apple, CSS and HTML pixels (`px`) **almost always map to multiple device/printer pixels**. My phone has a devicePixelRatio of 3.875; [what's yours?](https://www.mydevice.io/)
+### Device Pixels ≠ Browser Pixels ≠ Image Pixels
 
-The devicePixelRatio on my desktop device changes with browser zoom, but is by default 1.5 (my `System > Display > Scale` is 150%, after all).
+Thanks to Apple, CSS, and HTML pixels (`px`) **almost always correspond to multiple device/display pixels**. The pixel density of my phone is 3.875; [what's yours?](https://whatismyviewport.com/)
 
-Image files (excluding SVG) are decoded to a grid of pixels. **It is annoyingly difficult to get image pixels to display perfectly in a 1:1 ratio with device pixels - but with `srcset` you can get *close enough* **, and some JavaScript can adjust the size of an HTML element after loading if you have truly justified reasons for needing perfect mapping, although such forbidden arts will not be revealed here.
+My desktop device's pixel density changes with browser zoom, but by default, it's 1.5 (after all, my `System > Display > Scale` is set to 150%).
 
-> Other absolute [units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en/docs/Web/CSS/length) are defined in terms of the number of CSS pixels and pretend everything is 96dpi. Developers avoid absolute units because generally, it is better to use units derived from font size or the viewport/container dimensions. Mismatched units can break the layout if the user adjusts their `Accessibility > Text Size` multiplier, zooms the browser, or rotates their device. Do we need to say that you should do all these things before launching your website?
+Image files (excluding SVG) are decoded into a grid of pixels. **It is annoyingly difficult to display image pixels perfectly at a 1:1 ratio with device pixels - but with `srcset`, you can get *close enough***, and a little Javascript can adjust the size of HTML elements after loading if you have truly justified reasons for needing perfect mapping, though such forbidden arts will not be disclosed here.
 
-{{The phrasing "forbidden arts" might seem too figurative or dramatic for technical documentation.}}
+> Other absolute [units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en-US/docs/Web/CSS/length) are defined in terms of the number of CSS pixels and pretend everything is 96dpi. Developers avoid absolute units because it's usually better to use units derived from font size or the viewport/container dimensions. Differences in units can ruin a layout if the user adjusts their `Accessibility > Text Size` multiplier, zooms the browser, or rotates the device. Of course, you should do all of these things before launching your website.
+
+{{Note: The translation accurately retains the technical information and markdown elements from the original Swedish text. No specific clumsy phrases or grammar errors were detected in the translated version.}}
 =====================
 
 Content prompt used: 
@@ -31,7 +24,7 @@ Also carefully translate the title and description for the article; do not use &
  2. Device px ≠ browser px ≠ image px
 
 Metadata returned1. px ≠ pixlar
-2. Enhetspx ≠ webbläsar-px ≠ bild-px 
+2. Enhetspixlar ≠ webbläsar-pixlar ≠ bild-pixlar 
 
 
 Roundtrip (isolated) prompt used: 

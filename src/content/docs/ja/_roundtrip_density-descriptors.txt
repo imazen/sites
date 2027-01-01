@@ -1,33 +1,33 @@
 ---
-taskInputHash: df697ffe97d56870
-title: High-Density Descriptors and srcset
-description: 'Example of using high-density descriptors with `srcset`'
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: 2016d7bc922bc991
+title: Density Descriptors and srcset
+description: 'Examples of using density descriptors in `srcset`'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Using srcset with high-density descriptors is a simple and effective way to provide optimal images for the user's device, enhancing both performance and user experience. This guide explains the basics of using high-density descriptors with srcset and provides helpful markup examples.
+By using srcset with density descriptors, you can provide the most suitable image for each user's device, achieving a simple and effective method to enhance performance and user experience. This guide explains the basics of srcset using density descriptors and provides useful markup examples.
 
-## What is Srcset with High-Density Descriptors?
+## What is Srcset with Density Descriptors?
 
-Srcset is an HTML attribute that specifies multiple image sources for a single `<img>` element. Density descriptors (`x`) are used in combination with srcset to provide images of different resolutions based on the display's pixel density.
+Srcset is an HTML attribute designed to allow the specification of multiple image sources for a single `<img>` element. A density descriptor (`x`) is used in combination with srcset to provide images of different resolutions based on the user's display pixel density.
 
-## When to Use Srcset with High-Density Descriptors
+## When to Use Srcset with Density Descriptors
 
-It is particularly useful to use srcset with high-density descriptors in the following cases:
-1. When you want to provide high-resolution images for high DPI displays (e.g., Retina displays) while providing low-resolution images for standard displays.
-2. When you want to enhance page performance by supplying the optimal image size for each user's device.
+Using srcset with density descriptors is particularly useful in the following cases:
+1. When you want to deliver high-resolution images to high DPI displays (e.g., Retina displays) while providing lower resolution images to standard displays.
+2. When you want to enhance page performance by providing the image size that is most suitable for each user's device.
 
-## Implementing Srcset with High-Density Descriptors
+## Implementing Srcset with Density Descriptors
 
-To use srcset with high-density descriptors, follow these steps:
+To use srcset with density descriptors, follow these steps:
 1. Prepare images at different resolutions.
-2. Add the `srcset` attribute to the `<img>` element, including image sources and their corresponding density descriptors.
-3. Optionally add the `sizes` attribute to specify the displayed size of the image on the screen.
+2. Add the `srcset` attribute to the `<img>` element and specify the image sources along with their corresponding density descriptors.
+3. (Optionally) Add the `sizes` attribute to specify the size of the images to be displayed on the screen.
 
 ### Markup Example
 
-Below is an example of how to implement srcset with high-density descriptors in your markup:
+Here is an example of how to implement srcset with density descriptors in markup:
 
 ```html
 <img src="example-image-1x.jpg"
@@ -36,13 +36,13 @@ Below is an example of how to implement srcset with high-density descriptors in 
 ```
 
 This markup example includes:
-- **src**: The default image source displayed if the browser does not support srcset.
-- **srcset**: A list of image sources and their density descriptors (1x, 2x, 3x) for selecting the optimal image based on the user's display.
-- **alt**: A description of the image to improve accessibility.
+- **src**: The default image source shown if the browser does not support srcset.
+- **srcset**: A list of image sources and their density descriptors (1x, 2x, 3x). The browser selects the most appropriate image based on the user's display.
+- **alt**: A description of the image for accessibility.
 
-And that's it! By implementing srcset with high-density descriptors, you've successfully improved your website's performance and user experience.
+That's it! You have successfully implemented srcset with density descriptors, improving the performance and user experience of your website.
 
-{{Note that "High-Density Descriptors" might not be the technical term most broadly understood. "Density Descriptors" suffices to describe the '1x', '2x', etc., within "srcset". "High-Density Descriptors" suggests all usages are for high-resolution outcomes.}}
+{{There are no notable mistakes or clumsy phrasing in the translation.}}
 =====================
 
 Content prompt used: 
@@ -55,8 +55,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Density descriptors & srcset
  2. Examples of using density descriptors in `srcset`
 
-Metadata returned1. 高密度ディスクリプタとsrcset
-2. `srcset`で高密度ディスクリプタを使用する例 
+Metadata returned1. 密度記述子と srcset
+2. `srcset` における密度記述子の使用例 
 
 
 Roundtrip (isolated) prompt used: 

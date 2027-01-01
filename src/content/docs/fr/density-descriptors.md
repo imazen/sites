@@ -1,24 +1,24 @@
 ---
-taskInputHash: 8f0cd4d6d9d6af08
+taskInputHash: 4d4778a2a89710ac
 title: Descripteurs de densité et srcset
 description: Exemples d'utilisation des descripteurs de densité dans `srcset`
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: fr
 ---
-L'attribut Srcset avec des descripteurs de densité offre une méthode simple et efficace pour diffuser l'image la plus appropriée sur chaque appareil utilisateur, améliorant ainsi les performances et l'expérience utilisateur. Ce guide vous guidera à travers les éléments essentiels de l'utilisation de srcset avec des descripteurs de densité et fournira des exemples de balisage pour votre convenance.
+Le srcset avec des descripteurs de densité fournit une méthode simple et efficace pour livrer l'image la plus adaptée à chaque appareil utilisateur, améliorant ainsi les performances et l'expérience utilisateur. Ce guide vous expliquera les éléments essentiels de l'utilisation de srcset avec des descripteurs de densité et fournira des exemples de balisage pour votre commodité.
 
-## Qu'est-ce que Srcset avec des Descripteurs de Densité ?
+## Qu'est-ce que le Srcset avec Descripteurs de Densité ?
 
-Srcset est un attribut HTML conçu pour vous permettre de spécifier plusieurs sources d'images pour un seul élément `<img>`. Les descripteurs de densité (`x`) sont utilisés en conjonction avec srcset pour fournir des images de différentes résolutions en fonction de la densité de pixels de l'affichage de l'utilisateur.
+Srcset est un attribut HTML conçu pour vous permettre de spécifier plusieurs sources d'images pour un seul élément `<img>`. Les descripteurs de densité (`x`) sont utilisés en conjonction avec srcset pour fournir des images de différentes résolutions en fonction de la densité de pixels de l'écran de l'utilisateur.
 
-## Quand Utiliser Srcset avec des Descripteurs de Densité
+## Quand Utiliser le Srcset avec Descripteurs de Densité
 
 L'utilisation de srcset avec des descripteurs de densité est particulièrement utile lorsque vous souhaitez :
-1. Proposer des images haute résolution aux écrans haute-DPI (par exemple, les écrans Retina) tout en fournissant des images de résolution plus basse aux écrans standard.
-2. Améliorer les performances de la page en diffusant la taille d'image la plus appropriée à chaque appareil utilisateur.
+1. Fournir des images haute résolution aux écrans haute DPI (par exemple, les écrans Retina) tout en proposant des images de résolution inférieure aux écrans standard.
+2. Améliorer les performances de la page en livrant la taille d'image la plus appropriée à l'appareil de chaque utilisateur.
 
-## Mise en Œuvre de Srcset avec des Descripteurs de Densité
+## Mise en Œuvre du Srcset avec des Descripteurs de Densité
 
 Pour utiliser srcset avec des descripteurs de densité, suivez ces étapes :
 1. Préparez vos images dans différentes résolutions.
@@ -27,7 +27,7 @@ Pour utiliser srcset avec des descripteurs de densité, suivez ces étapes :
 
 ### Exemple de Balisage
 
-Voici un exemple de la mise en œuvre de srcset avec des descripteurs de densité dans votre balisage :
+Voici un exemple de comment implémenter srcset avec des descripteurs de densité dans votre balisage :
 
 ```html
 <img src="example-image-1x.jpg"
@@ -36,8 +36,8 @@ Voici un exemple de la mise en œuvre de srcset avec des descripteurs de densit�
 ```
 
 Cet exemple de balisage inclut : 
-- **src** : La source d'image par défaut, affichée si le navigateur ne prend pas en charge srcset.
-- **srcset** : La liste des sources d'images et de leurs descripteurs de densité (1x, 2x, 3x). Le navigateur choisira l'image la plus appropriée en fonction de l'affichage de l'utilisateur.
+- **src** : La source d'image par défaut, affichée si le navigateur ne supporte pas srcset.
+- **srcset** : La liste des sources d'images et leurs descripteurs de densité (1x, 2x, 3x). Le navigateur choisira l'image la plus appropriée en fonction de l'écran de l'utilisateur.
 - **alt** : Une description de l'image à des fins d'accessibilité.
 
-Et voilà ! Vous avez réussi à mettre en œuvre srcset avec des descripteurs de densité, améliorant ainsi les performances et l'expérience utilisateur de votre site web.
+Et voilà ! Vous avez mis en œuvre avec succès le srcset avec des descripteurs de densité, améliorant ainsi les performances et l'expérience utilisateur de votre site web.

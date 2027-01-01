@@ -1,20 +1,19 @@
 ---
-taskInputHash: c65be8f7d9bb5f50
-title: Breiten- und Dichtebeschreiber
-description: Beispiele für die Verwendung von Breiten- und Dichtebeschreibern in `srcset`
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: ac4afe89e19ac408
+title: Breiten- und Dichtebeschreibungen
+description: Beispiele zur Verwendung von Breiten- und Dichtebeschreibungen in `srcset`
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: de
 ---
-Verstehen der Breiten- (w) und Dichtebeschreibung (x) im `srcset`. Verwenden Sie Beispiele und Markdown. 
+Verstehen von Breiten- (w) und Dichtebeschreibungen (x) in `srcset`. Verwenden Sie Beispiele und verwenden Sie Markdown.
 
-> `srcset` ist ein HTML-Attribut, das Entwicklern ermöglicht, mehrere Bildquellen mit unterschiedlichen Auflösungen oder Pixeldichten bereitzustellen, und dem Browser erlaubt, das entsprechende Bild basierend auf den Anzeigeeigenschaften des Geräts auszuwählen. Das `srcset`-Attribute verwendet eine Kombination aus `URL` und `w` oder `x` Beschreibungen, um die Bilder anzugeben. 
+> `srcset` ist ein HTML-Attribut, das Entwicklern ermöglicht, mehrere Bildquellen mit unterschiedlichen Auflösungen oder Pixeldichten bereitzustellen und dem Browser die Auswahl des passenden Bildes basierend auf den Anzeigeeigenschaften des Geräts zu überlassen. Das `srcset`-Attribut verwendet eine Kombination aus `URL` und `w`- oder `x`-Beschreibungen, um die Bilder anzugeben.
+## Breiten- (`w`) Beschreibung
 
-## Breiten (`w`) Beschreibung
+> Die `w`-Beschreibung wird verwendet, um die Breite eines Bildes in Pixeln anzugeben. Sie wird verwendet, wenn wir dem Browser die Abmessungen eines Bildes bereitstellen möchten, damit er das passende Bild für den verfügbaren Bildschirmplatz auswählen kann.
 
-> Der `w`-Beschreiber wird verwendet, um die Breite eines Bildes in Pixeln anzugeben. Er wird verwendet, wenn wir dem Browser die Abmessungen eines Bildes bereitstellen möchten, sodass er das geeignete Bild für den verfügbaren Bildschirmplatz auswählen kann.
-
-> Die Syntax zur Verwendung des `w`-Beschreibers in `srcset` ist wie folgt:
+> Die Syntax für die Verwendung der `w`-Beschreibung in `srcset` ist wie folgt:
 
 ```html
 <img src="small.jpg"
@@ -24,13 +23,14 @@ Verstehen der Breiten- (w) und Dichtebeschreibung (x) im `srcset`. Verwenden Sie
   alt="Beispielbild">
 ```
 
-> Im obigen Beispiel haben wir dem Browser drei Bilder und deren entsprechende Breiten in Pixeln bereitgestellt. Der Browser wählt das Bild mit der nächstgelegenen Breite zum verfügbaren Bildschirmplatz aus. 
 
-## Dichte (`x`) Beschreibung
 
-> Der `x`-Beschreiber wird verwendet, um die Pixeldichte eines Bildes anzugeben, das Verhältnis von physischen Pixeln zu CSS-Pixeln. Er wird verwendet, wenn wir dem Browser verschiedene Versionen desselben Bildes mit unterschiedlichen Pixeldichten bereitstellen möchten.
+> Im obigen Beispiel haben wir dem Browser drei Bilder und deren jeweilige Breiten in Pixeln bereitgestellt. Der Browser wird das Bild mit der Breite auswählen, die dem verfügbaren Bildschirmplatz am nächsten kommt.
+## Dichte- (`x`) Beschreibung
 
-> Die Syntax zur Verwendung des `x`-Beschreibers in `srcset` ist wie folgt:
+> Die `x`-Beschreibung wird verwendet, um die Pixeldichte eines Bildes anzugeben, das ist das Verhältnis von physischen Pixeln zu CSS-Pixeln. Sie wird verwendet, wenn wir dem Browser verschiedene Versionen desselben Bildes mit unterschiedlichen Pixeldichten bereitstellen möchten.
+
+> Die Syntax für die Verwendung der `x`-Beschreibung in `srcset` ist wie folgt:
 
 ```html
 <img src="small.jpg"
@@ -40,6 +40,7 @@ Verstehen der Breiten- (w) und Dichtebeschreibung (x) im `srcset`. Verwenden Sie
   alt="Beispielbild">
 ```
 
-> Im obigen Beispiel haben wir dem Browser drei Bilder und deren entsprechende Pixeldichten bereitgestellt. Der Browser wird das Bild mit der nächstgelegenen Pixeldichte zum Bildschirm des Geräts auswählen.
 
-> Beachten Sie, dass die `w`- und `x`-Beschreibungen zusammen im gleichen `srcset`-Attribut verwendet werden können, um dem Browser mehr Auswahlmöglichkeiten zu bieten.
+> Im obigen Beispiel haben wir dem Browser drei Bilder und deren entsprechende Pixeldichten bereitgestellt. Der Browser wird das Bild mit der Pixeldichte auswählen, die der des Geräts am nächsten kommt.
+
+> Beachten Sie, dass die `w`- und `x`-Beschreibungen gemeinsam im gleichen `srcset`-Attribut verwendet werden können, um dem Browser mehr Auswahlmöglichkeiten zu bieten.

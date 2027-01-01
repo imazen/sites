@@ -1,8 +1,8 @@
 ---
 title: Modern Background Image CSS
 description: Modern solutions for responsive background images in 2024
-date_published: '2024-02-07'
-date_modified: '2024-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 Need a responsive hero image that works everywhere?

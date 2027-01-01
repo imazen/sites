@@ -1,16 +1,16 @@
 ---
-taskInputHash: 791983b972d18c2a
+taskInputHash: 0487a3ea028fd5de
 title: Neue CSS-Funktionen für Bilder
 description: Neue CSS-Funktionen für Bilder
 sidebar_sort_priority: 1000
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: de
 ---
-Modernes CSS bietet Entwicklern präzise, effektive Werkzeuge für eine robuste Bildverarbeitung:
+Moderne CSS bietet Entwicklern prägnante, effektive Werkzeuge für eine robuste Bildverarbeitung:
 
 - **Seitenverhältnis:**  
-  Die Eigenschaft `aspect-ratio` erzwingt feste Proportionen, stabilisiert Layouts und verhindert unerwartete Verschiebungen, während Bilder geladen werden.  
+  Die `aspect-ratio`-Eigenschaft erzwingt feste Proportionen, stabilisiert Layouts und verhindert unerwartete Verschiebungen beim Laden von Bildern.  
   ```css  
   .container {  
     aspect-ratio: 16/9;  
@@ -18,7 +18,7 @@ Modernes CSS bietet Entwicklern präzise, effektive Werkzeuge für eine robuste 
   ```
 
 - **Object Fit & Object Position:**  
-  Verwenden Sie `object-fit` (z. B. `cover`, `contain`) und `object-position`, um die Bildskalierung und -ausrichtung innerhalb ihrer Container präzise zu steuern und so ungeschicktes Zuschneiden oder Verzerrungen zu vermeiden.  
+  Verwenden Sie `object-fit` (z.B. `cover`, `contain`) und `object-position`, um die Bildskalierung und -ausrichtung innerhalb ihrer Container präzise zu steuern und ungeschicktes Zuschneiden oder Verzerren zu vermeiden.  
   ```css  
   img {  
     object-fit: cover;  
@@ -27,7 +27,7 @@ Modernes CSS bietet Entwicklern präzise, effektive Werkzeuge für eine robuste 
   ```
 
 - **Image-Set für Auflösungsanpassung:**  
-  Die Funktion `image-set()` bietet einen Auflösungswechsel für Hintergrundbilder, um auf hochauflösenden Geräten optimale Klarheit zu gewährleisten.  
+  Die Funktion `image-set()` bietet den Wechsel der Auflösung für Hintergrundbilder, um auf hochauflösenden Geräten optimale Klarheit zu gewährleisten.  
   ```css  
   .hero {  
     background-image: image-set(url("hero.png") 1x, url("hero@2x.png") 2x);  
@@ -35,6 +35,6 @@ Modernes CSS bietet Entwicklern präzise, effektive Werkzeuge für eine robuste 
   ```
 
 - **Zusätzliche Verbesserungen:**  
-  `image-rendering` verfeinert Skalierungsalgorithmen für scharfe Ausgaben (ideal für Pixelkunst), während `filter` dynamische visuelle Effekte direkt in CSS ermöglicht.
+  `image-rendering` optimiert die Skalierungsalgorithmen für scharfe Ergebnisse (ideal für Pixelgrafiken), während `filter` dynamische visuelle Effekte direkt in CSS ermöglicht.
 
-Diese Funktionen optimieren die Bildpräsentation erheblich und reduzieren die Abhängigkeit von JavaScript-Tricks und komplexen Workarounds, was die alltäglichen Entwicklungsaufgaben deutlich erleichtert.
+Diese Funktionen vereinfachen die Bilddarstellung erheblich, reduzieren die Abhängigkeit von JavaScript-Tricks und komplexen Workarounds und erleichtern somit merklich die täglichen Entwicklungsaufgaben.

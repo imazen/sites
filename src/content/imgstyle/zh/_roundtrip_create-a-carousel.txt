@@ -1,20 +1,23 @@
 ---
-taskInputHash: 5fe0f2957aca9e58
-title: Creating a Carousel
-description: How to create a carousel on a website
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
-lang: zh
----
-Below are the general steps to create an image carousel on a website:
-1. Create a new HTML file for your image carousel. You can name it something like "carousel.html".
-2. Add an HTML structure in the file, typically including a head section with a title and any necessary CSS stylesheets, and a body section where you can add the actual carousel.
-3. Use a `<div>` tag to create a container for the carousel. Give it an ID or class for styling purposes later.
-4. Within the container, use `<img>` tags to add individual image elements. You can set the src attribute to the image file path or URL, and add any alt text or descriptions as needed.
-5. Use `<button>` or `<a>` tags to add navigation buttons for the carousel. You will need one button or link for the left arrow and one for the right arrow.
-6. Add JavaScript code to make your carousel functional. You need to listen for click events on the navigation buttons and update the carousel display accordingly. This can be done using the DOM API or JavaScript libraries such as jQuery or React.
 
-Here is a sample code for creating a simple image carousel using jQuery:
+taskInputHash: f09b72daeb5658e0
+title: |-
+  Translate the article title and description carefully; don't use & or < or >
+   Create a Carousel
+description: How to create a carousel on a website
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
+The following are the general steps to creating an image carousel on a website:
+1. Create a new HTML file for your image carousel. You can name it “carousel.html”.
+2. Add the HTML structure to the file. This usually includes a head section containing the title and any necessary CSS stylesheets, and a body section where you will add the actual carousel.
+3. Use a `<div>` tag to create a container for your carousel. Give it an ID or class so that you can style it later.
+4. Inside the container, use `<img>` tags to add individual image elements. You can set the source attribute to the image file path or URL and add any alt text or captions as needed.
+5. Use `<button>` or `<a>` tags to add navigation buttons to the carousel. You will need one button or link for the left arrow, and another for the right arrow.
+6. Add JavaScript code to make your carousel functional. You need to listen for click events on the navigation buttons and update the carousel display accordingly. You can use the DOM API or JavaScript libraries like jQuery or React to accomplish this.
+
+Here is a code example for creating a simple image carousel using jQuery:
 
 ```html
 <!DOCTYPE html>
@@ -82,10 +85,7 @@ Here is a sample code for creating a simple image carousel using jQuery:
 					0:{
 ```
 
-Mistakes or Clumsy Phrasing or Grammar Notes:
-- {{Note that the term "轮播图" is translated as "carousel," which is the correct technical term in English.}}
-- {{All the steps are translated clearly, keeping the technical details and instructions intact.}}
-- {{Styling and functionality are well explained, and there are no mismatches between the original instruction and the translation.}}
+{{No mistakes or clumsy phrasing detected.}}
 =====================
 
 Content prompt used: 
@@ -98,7 +98,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Create a carousel
  2. How to create a carousel on a website
 
-Metadata returned1. 创建轮播图
+Metadata returned同时仔细翻译文章的标题和描述；不要使用&或<或>
+1. 创建轮播图
 2. 如何在网站上创建轮播图 
 
 

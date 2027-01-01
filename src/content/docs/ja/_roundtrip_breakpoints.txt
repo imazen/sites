@@ -1,40 +1,42 @@
+---
+taskInputHash: d6cfa023737aa72b
+title: Breakpoints and Images
+description: The reasons why breakpoints sometimes matter for images (but not always)
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
 ### Background
 
-Different layouts are required for small screens and large monitors. For the purposes of `srcset` and `sizes`, it is necessary to know the points at which the layout changes.
+Small screens and large monitors require different layouts. For the purpose of `srcset` and `sizes`, it's important to know at which points the layout changes.
 
-Web developers must decide what to shrink, hide, or move on small screens, or what to expand, reveal, or add on large screens. And the available information is very limited. Is the user on a tablet, a smartphone in landscape mode, or a small browser window?
+Web developers need to decide what to shrink, hide, or rearrange for smaller screens, and more generally, what to enlarge, reveal, or add for larger screens. Moreover, they have very little information. Are users using a tablet or phone in landscape mode, or is it a small browser window?
 
-We have to choose an arbitrary viewport width where the layout changes. This is called a **breakpoint**. It is any number of CSS pixels ([not device pixels](/ja/pixels-not-pixels)). Polypane has an [excellent article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) on commonly used breakpoints.
+We have to choose arbitrary viewport widths where the layout changes. These are called **breakpoints**. They are arbitrary numbers of CSS pixels ([not device pixels](/en/pixels-not-pixels)). Polypane has an [excellent article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) on the commonly used breakpoints.
 
-Some images (such as logos, icons, and buttons) may be exempt from layout shifts caused by these breakpoints (and might be fine using [density descriptors for srcset](/ja/density-descriptors)).
+Some images (like logos, icons, buttons) may be immune to the layout changes triggered by these breakpoints (and may not have issues with [srcset density descriptors](/en/density-descriptors)).
 
-Images of main content are constrained by the size of their container. Typically, the main content area of a page is limited by a specific width, `max-width`, on larger screens, while on small screens, the main content area fills the entire viewport.
+Images in the main content are constrained to their container’s size. Generally, the main content area on a page is constrained to a specific width at the largest screens, with a `max-width`, while on small screens, the main content area fills the entire viewport.
 
-When there are multiple columns at some breakpoints, the percentage of the viewport width that images occupy changes, making it difficult to calculate effective size rules.
+When you have multiple columns at a breakpoint, the percentage of the viewport width that the image occupies changes, making it harder to calculate effective sizes rules.
 
-### A Simple Method
+### A Simple Way
 
-That being said, try not to overthink this. The following approximation is likely enough:
+However, don't overthink this. You'll do very well with the following approximation.
 
-1. What is the size at which the main column (or the image container) stops growing? Up to that viewport width, you can specify that the image occupies 100% of the viewport width in the image's `sizes` attribute by using `100vw`.  
-2. What is the maximum width that container achieves? Set that as the fixed `width` for everything else.
+1. At what size does the main column (or the container for images) stop growing? Up to that viewport width, you can use `100vw` in the image’s `sizes` attribute to indicate that the image occupies 100% of the viewport width.  
+2. What is the maximum width the container will reach? Set that as the fixed `width` for everything else.
 
-If the answer to question 1 is 700px and the answer to question 2 is 800px, you can use the following `sizes` attribute:
+If the answer to 1 is 700px and the answer to 2 is 800px, you can use the following `sizes` attribute:
 
 ```html
 <!-- These are CSS pixels, not device pixels or image pixels. -->
-<img [...] sizes="(max-width: 700px) 100vw, 800px" />
+<img [...] sizes="(max-width: 700px) 100vw, 800px"  />
 ```
 
-> You might think that browsers can handle these calculations well based on CSS. Unfortunately, browsers are eager to choose image URLs before stylesheets are downloaded, so you have to do the calculations yourself. And, if it's not perfect, so be it.
+> You might think that browsers could handle these calculations well based on CSS. Unfortunately, browsers are eager to choose image URLs *before* they download stylesheets. So, we have to calculate it ourselves, and it's natural if it’s imperfect.
 
----
-
-Mistakes or Clumsy Phrasing:
-
-1. {{Note that the term "main column" might suggest a single column, but contextually it's referring to the main content area, which might confuse readers if not familiar with web design terminologies.}}
-2. {{The phrase "calculation to handle yourself" might be clearer as "perform the calculation yourself".}}
-3. {{The concept of breakpoints, srcset, and sizes are technically described, assuming the reader has some foundational knowledge of web development, which could be challenging for beginners.}}
+{{Mistakes or Clumsy Phrasing: The term "任意の数値のCSSピクセル" was translated to "arbitrary numbers of CSS pixels," which is accurate but could also be phrased as "an arbitrary value in CSS pixels" for clarity. The expression for browser eagerness, "積極的です," was aptly translated but may not fully capture the "eagerness" nuance, though it's syntactically correct.}}
 =====================
 
 Content prompt used: 
@@ -48,7 +50,7 @@ Also carefully translate the title and description for the article; do not use &
  2. Why some (but not all) breakpoints matter for your images
 
 Metadata returned1. ブレークポイントと画像
-2. なぜ画像に関係するブレークポイントがあるのか（すべてではないが） 
+2. 画像にとって重要な場合がある（すべてではないが）ブレークポイントの理由 
 
 
 Roundtrip (isolated) prompt used: 
