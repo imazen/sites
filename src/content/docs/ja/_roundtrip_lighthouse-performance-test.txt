@@ -1,28 +1,29 @@
 ---
-taskInputHash: 5da3b64c10bf41eb
+taskInputHash: 4d62ea8ab45bb49f
 title: Testing Performance with Lighthouse
-description: Steps to test a website's performance using Lighthouse
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: Steps on how to test website performance using Lighthouse
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-How to test site performance with Lighthouse
 
-> Lighthouse is a tool that can be used to measure the performance, accessibility, and other aspects of a website. To test a website's performance using Lighthouse, follow these steps:
+How to test site performance with Lighthouse?
+
+> Lighthouse is a tool that can be used to measure a website's performance, accessibility, and other aspects. To test your website's performance with Lighthouse, follow these steps:
 >
 > 1\. Open the Google Chrome web browser and navigate to the page you want to test.
-> 
-> 2\. Click the three dots in the top-right corner of the browser window, select "More tools", then select "Developer tools", or use the keyboard shortcut "Ctrl+Shift+I" (Windows, Linux) or "Command+Option+I" (macOS).
-> 
-> 3\. In the Developer tools panel, click the Lighthouse icon on the left side of the panel, or press "Ctrl+Shift+P" (Windows, Linux) or "Command+Shift+P" (macOS) to open the command menu, type "Lighthouse" and select "Generate report".
-> 
-> 4\. In the Lighthouse dialog box, select the performance and other relevant options you want to test and click "Generate report".
-> 
-> 5\. Once Lighthouse completes the analysis, a report will be displayed with scores and recommendations for improving the website's performance, accessibility, and other areas.
 >
-> By following these steps, you can test and optimize a website's performance using Lighthouse, thereby improving user experience and search engine rankings.
+> 2\. Click on the three dots at the top right corner of the browser window, select "More tools", then "Developer tools", or simply use the keyboard shortcut "Ctrl+Shift+I" (Windows, Linux) or "Command+Option+I" (macOS).
+>
+> 3\. In the developer tools panel, click the Lighthouse icon located on the left side of the panel or press "Ctrl+Shift+P" (Windows, Linux) or "Command+Shift+P" (macOS) to open the command menu, type "Lighthouse", and select "Generate report".
+>
+> 4\. In the Lighthouse dialog box, choose the performance and other relevant options you wish to test, then click "Generate report".
+>
+> 5\. Once Lighthouse completes the analysis, a report will be displayed containing the scores and recommendations for improving the website's performance, accessibility, and other areas.
+>
+> By following these steps, you can test and optimize your website's performance using Lighthouse, helping improve user experience and search engine rankings.
 
-{{There are no mistakes or clumsy phrasings in the translation.}}
+{{No mistakes or clumsy phrasing were found in the translation provided.}}
 =====================
 
 Content prompt used: 
@@ -36,7 +37,7 @@ Also carefully translate the title and description for the article; do not use &
  2. Steps on how to test a website's performance using Lighthouse
 
 Metadata returned1. Lighthouseでパフォーマンスをテストする
-2. Lighthouseを使用してウェブサイトのパフォーマンスをテストする手順 
+2. Lighthouseを使用してウェブサイトのパフォーマンスをテストする方法のステップ 
 
 
 Roundtrip (isolated) prompt used: 

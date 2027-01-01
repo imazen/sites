@@ -1,24 +1,19 @@
 ---
-taskInputHash: 1ed9ba24148e4447
-title: >-
-  Übersetzen Sie auch sorgfältig den Titel und die Beschreibung des Artikels;
-  verwenden Sie nicht & oder < oder >
-
-   Eine Galerie erstellen
+taskInputHash: 101ea307db292697
+title: Eine Galerie erstellen
 description: Wie man eine Galerie auf einer Website erstellt
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: de
 ---
 Hier sind die allgemeinen Schritte, um eine Bildergalerie auf einer Website zu erstellen:
-
-1. Erstellen Sie eine neue HTML-Datei für Ihre Bildergalerie. Sie können sie beispielsweise "galerie.html" benennen.
-2. Fügen Sie die HTML-Struktur zu Ihrer Datei hinzu. Diese umfasst in der Regel den Head-Bereich mit einem Titel und allen notwendigen CSS-Stylesheets sowie den Body-Bereich, in dem Sie die eigentliche Galerie hinzufügen.
-3. Erstellen Sie einen Container für Ihre Galerie mithilfe eines `<div>`-Tags. Geben Sie ihm eine ID oder eine Klasse, damit Sie ihn später stylen können.
-4. Fügen Sie innerhalb des Containers einzelne Bildelemente mit dem `<img>`-Tag hinzu. Sie können das source-Attribut auf den Bilddateipfad oder die URL setzen und bei Bedarf Alternativtexte oder Bildunterschriften hinzufügen.
+1. Erstellen Sie eine neue HTML-Datei für Ihre Bildergalerie. Sie können sie beispielsweise „gallery.html“ nennen.
+2. Fügen Sie die HTML-Struktur zu Ihrer Datei hinzu. Dies umfasst in der Regel den Kopfbereich mit einem Titel und erforderlichenfalls CSS-Stilvorlagen sowie den Körperbereich, in dem Sie die eigentliche Galerie hinzufügen.
+3. Erstellen Sie einen Container für Ihre Galerie mit einem `<div>`-Tag. Geben Sie ihm eine ID oder eine Klasse, damit Sie ihn später stylen können.
+4. Fügen Sie innerhalb des Containers einzelne Bildelemente mithilfe des `<img>`-Tags hinzu. Sie können das Attribut „src“ auf den Bildpfad oder die URL setzen und je nach Bedarf Alt-Text oder Bildunterschriften hinzufügen.
 5. Stylen Sie Ihre Galerie mit CSS. Sie können Eigenschaften wie display, width, height, margin, padding und border verwenden, um das Layout und das Erscheinungsbild Ihrer Galerie zu steuern.
 
-Hier ist ein Beispielcode zur Erstellung einer einfachen Bildergalerie:
+Hier ist ein Beispielcode für die Erstellung einer einfachen Bildergalerie:
 
 ```html
 <!DOCTYPE html>
@@ -53,6 +48,6 @@ Hier ist ein Beispielcode zur Erstellung einer einfachen Bildergalerie:
 </html>
 ```
 
-In diesem Beispiel hat der Galerien-Container eine Klasse „gallery“ und wird mithilfe von Flexbox gestaltet, um die Bilder in einem Raster anzuordnen. Jedes Bild hat eine Breite von 300px, eine Höhe von 200px, einen Abstand von 10px und einen Rahmen von 2px solid black. Die Objekt-Eigenschaft object-fit wird verwendet, um sicherzustellen, dass die Bilder ihr Seitenverhältnis beibehalten, auch wenn sie nicht die gleiche Größe haben.
+In diesem Beispiel hat der Galerien-Container eine Klasse „gallery“ und wird mithilfe von Flexbox gestylt, um die Bilder in einem Raster anzuordnen. Jedes Bild hat eine Breite von 300px, eine Höhe von 200px, einen Rand von 10px und eine Umrandung von 2px solid black. Die Eigenschaft „object-fit“ wird verwendet, um sicherzustellen, dass die Bilder ihr Seitenverhältnis beibehalten, auch wenn sie nicht die gleiche Größe haben.
 
-Sie können diesen Code an Ihre spezifischen Bedürfnisse und Designvorlieben anpassen.
+Sie können diesen Code an Ihre spezifischen Bedürfnisse und Designpräferenzen anpassen.

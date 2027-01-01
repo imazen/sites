@@ -1,21 +1,20 @@
 ---
-taskInputHash: 53c35053b40447fb
-title: srcset et tailles <img>
-description: Un guide efficace et opinionné sur les images réactives pour 2023
+taskInputHash: 7b0ac47f529049a2
+title: '`srcset` et tailles `<img>`'
+description: Un guide efficace et tranché pour les images réactives en 2023
 sidebar_sort_priority: 1000
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: fr
 ---
 
-**Un guide efficace et opinionné sur les images pour 2023**
+**Un guide efficace et tranché pour les images en 2023**
 
-Consultez la barre latérale pour un examen approfondi. Ceci est la référence rapide pour mettre à jour ces balises `<img>` afin de gérer les appareils modernes dans toutes leurs différentes tailles et densités de pixels. Vous devriez [savoir que pixels != pixels](/fr/pixels-not-pixels) et `devicePixelRatio` est plus susceptible d'être autour de 3.875 que 1:1. Les téléphones modernes prétendent être larges de 320 à 428px pour la lisibilité (en pixels CSS), mais ont de nombreux pixels de l'appareil par pixel CSS.
+Consultez la barre latérale pour une exploration approfondie. Voici la référence rapide pour mettre à jour ces balises `<img>` afin de gérer les appareils modernes dans toutes leurs tailles et densités de pixels variées. Vous devriez [savoir que pixels != pixels](/fr/pixels-not-pixels) et que `devicePixelRatio` est plus susceptible d'être autour de 3.875 que de 1:1. Les téléphones modernes prétendent être de 320-428px de large pour la lisibilité (en pixels CSS), mais ont de nombreux pixels de l'appareil par pixel CSS.
 
-> Si l'image ne change jamais de taille, peu importe combien vous réduisez la fenêtre du navigateur, vous devriez utiliser un [descripteur de densité à la place](/fr/density-descriptors). Cela convient souvent pour les logos, les icônes et les boutons.
+> Si votre image ne change jamais de taille, peu importe à quel point vous rétrécissez la fenêtre du navigateur, vous devriez utiliser [un descripteur de densité à la place](/fr/density-descriptors). Cela convient souvent aux logos, icônes et boutons.
 
-Connaissez-vous vos [breakpoints](/fr/breakpoints) ? Vous aurez besoin de ces chiffres pour affiner la solution ci-dessous - et au minimum le point d'arrêt de la largeur de la fenêtre où la zone de contenu principal cesse de croître.
-
+Connaissez-vous vos [points de rupture](/fr/breakpoints) ? Vous aurez besoin de ces chiffres pour affiner la solution ci-dessous - et au minimum le point de rupture de la largeur du viewport où la zone de contenu principale cesse de croître.
 
 ### La méthode facile
 
@@ -30,10 +29,10 @@ Connaissez-vous vos [breakpoints](/fr/breakpoints) ? Vous aurez besoin de ces ch
 
         sizes="(max-width: 700px) 100vw, 800px" alt="Chien faisant du vélo" />
 
-<!-- Nous avons supposé que vous avez un point d'arrêt à 700px. 
-      Et que sous cette largeur de fenêtre, cette image prend 100 % de la largeur, mais
-      lorsque la fenêtre est plus large, l'image est limitée à 800 pixels CSS -->
+<!-- Nous avons supposé que vous avez un point de rupture à 700px. 
+      Et que sous cette largeur de viewport, cette image prend 100% de la largeur, mais
+      quand le viewport est plus grand, l'image est limitée à 800 pixels CSS -->
 
-<!-- Cela suppose que vous utilisez un serveur d'images conforme à RIAPI tel qu'Imageflow. 
-     La production de variantes d'images à la volée est essentielle pour la tranquillité d'esprit des développeurs. -->
+<!-- Cela suppose que vous utilisez un serveur d'image compatible RIAPI tel qu'Imageflow. 
+     La production d'image à la volée est essentielle pour la tranquillité d'esprit du développeur. -->
 ```

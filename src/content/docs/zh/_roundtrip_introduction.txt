@@ -1,26 +1,26 @@
 ---
-taskInputHash: fa9beaeb1fdcbc85
-title: srcset and <img> sizes
-description: An efficient and opinionated guide to responsive images in 2023
+taskInputHash: 9d78a2194a5cbb21
+title: srcset and <img> Sizes
+description: 2023 Efficient and Opinionated Responsive Image Guide
 sidebar_sort_priority: 1000
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
-lang: en
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: zh
 ---
 
-**An Efficient and Opinionated Guide to Images in 2023**
+**2023 Efficient and Opinionated Image Guide**
 
-Check the sidebar for an in-depth discussion. This is a quick reference to upgrade those `<img>` tags to adapt to the various sizes and pixel densities of modern devices. You should [understand that pixels != pixels](/zh/pixels-not-pixels), and that `devicePixelRatio` is more likely to be closer to 3.875 rather than 1:1. Modern phones pretend to be 320-428px wide for readability (in CSS pixels), but each CSS pixel comprises multiple device pixels.
+Check the sidebar for in-depth content. This is a quick reference for upgrading those `<img>` tags to handle various sizes and pixel densities of modern devices. You should [know that pixels != pixels](/en/pixels-not-pixels), and `devicePixelRatio` is more likely to be 3.875 than 1:1. Modern phones pretend to be 320-428px wide (in CSS pixels) for readability, but each CSS pixel contains multiple device pixels.
 
-> If your image size never changes, no matter how narrow you make the browser window, you should use [density descriptors](/zh/density-descriptors) instead. This usually applies to logos, icons, and buttons.
+> If your image size never changes, no matter how you resize your browser window, you should use [density descriptors](/en/density-descriptors). This is often applicable for logos, icons, and buttons.
 
-Do you know what your [breakpoints](/zh/breakpoints) are? You'll need these numbers to fine-tune the solution below—at least the viewport width breakpoint at which the main content area stops growing.
+Do you know your [breakpoints](/en/breakpoints)? You need these numbers to fine-tune the solutions below—you need at least the viewport width breakpoint where the primary content area stops growing.
 
-### Simple Method
+### Simplified Method
 
 ```html
 
-<img src="img.jpg?w=480" 
+<img src = "img.jpg?w=480" 
         srcset="img.jpg?format=webp&w=480 480w, 
                 img.jpg?format=webp&w=800 800w, 
                 img.jpg?format=webp&w=1200 1200w, 
@@ -29,14 +29,15 @@ Do you know what your [breakpoints](/zh/breakpoints) are? You'll need these numb
 
         sizes="(max-width: 700px) 100vw, 800px" alt="Dog riding a bicycle" />
 
-<!-- We assume you have a breakpoint at 700px.
-      Below this viewport width, the image takes up 100% of the width, but when the viewport is larger, the image is limited to 800 CSS pixels -->
+<!-- We assume you have a breakpoint at 700px. 
+     Below this viewport width, the image occupies 100% of the width, but
+     when the viewport is larger, the image is limited to 800 CSS pixels -->
 
-<!-- Assuming you are using a RIAPI-compliant image server such as Imageflow.
-     On-the-fly generation of image variants is crucial for a developer’s sanity. -->
+<!-- This assumes you are using an RIAPI-compatible image server, such as Imageflow.
+     On-demand generation of image variants is crucial for the sanity of developers. -->
 ```
 
-{{Note: The phrase "having a breakpoint" might sound a bit informal; a more technical term could be "configured a breakpoint" or "established a breakpoint."}}
+{{There seem to be no mistakes in the translation. The sentence structure and word choices appear clear and correct.}}
 =====================
 
 Content prompt used: 
@@ -49,8 +50,8 @@ Also carefully translate the title and description for the article; do not use &
 1. srcset & <img> sizes 
  2. An Efficient and Opinionated Guide to Responsive Images for 2023
 
-Metadata returned1. srcset 和 <img> sizes 
-2. 2023年响应式图像的高效且有主见的指南 
+Metadata returned1. srcset 和 <img> 尺寸
+2. 2023 年高效且有主见的响应式图片指南 
 
 
 Roundtrip (isolated) prompt used: 

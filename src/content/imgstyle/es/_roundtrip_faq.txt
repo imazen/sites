@@ -1,17 +1,16 @@
 ---
-taskInputHash: ab5d0d98be556d82
+taskInputHash: 4d349d488ef23a8a
 title: Frequently Asked Questions
-description: >-
-  Frequently asked questions about styling and arranging images with CSS
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: Frequently asked questions about styling and layout of images with CSS
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Some common questions related to styling and arranging images with CSS include:
+Some common questions related to styling and layout of images with CSS include:
 
-**1. How do you set the size of an image in CSS?**
+**1. How do you resize an image in CSS?**
 
-To set the size of an image in CSS, you can use the `width` and `height` properties. For example, to set the width of an image to 300 pixels, you can use the following CSS code:
+To resize an image in CSS, you can use the `width` and `height` properties. For example, to set the width of an image to 300 pixels, you can use the following CSS code:
 
 ```css
 img {
@@ -21,7 +20,7 @@ img {
 
 **2. How do you center an image horizontally and vertically using CSS?**
 
-To center an image horizontally and vertically using CSS, you can use the properties `display: flex`, `justify-content: center`, and `align-items: center` in a container that holds the image. For example, to center an image within a `div` element, you can use the following CSS code:
+To center an image horizontally and vertically using CSS, you can use `display: flex` with the properties `justify-content: center` and `align-items: center` on a container that contains the image. For example, to center an image within a `div` element, you can use the following CSS code:
 
 ```css
 div {
@@ -90,7 +89,7 @@ img {
 }
 ```
 
-This will crop the image to a 100x100-pixel square starting from the top left corner. 
+This will crop the image to a 100x100 pixel square starting from the top left corner. 
 
 **8. How do you add a hover effect to an image using CSS?**
 
@@ -103,7 +102,7 @@ img {
 }
 
 img:hover {
-  /* Set the state of the image when hovering over it */
+  /* Set the state of the image when the mouse is over it */
   opacity: 1;
 }
 ``` 
@@ -118,7 +117,7 @@ img {
 }
 ```
 
-This will add a 10-pixel margin to the right of each image.
+This will add a margin of 10 pixels to the right of each image.
 
 **10. How do you create an image slideshow using CSS?**
 
@@ -137,9 +136,7 @@ img {
   animation: slideshow
 ```
 
-Mistakes or clumsy phrasing:
-
-{{Note that the translation was straightforward; no mistakes or awkward phrasing were found in the text.}}
+{{Note that the translated content cuts off before completing the statement for the "animation" property. This might be an issue in the original content.}}
 =====================
 
 Content prompt used: 
@@ -153,7 +150,7 @@ Also carefully translate the title and description for the article; do not use &
  2. Frequently asked questions regarding styling and laying out images with CSS
 
 Metadata returned1. Preguntas Frecuentes
-2. Preguntas frecuentemente hechas sobre el estilo y la disposición de imágenes con CSS 
+2. Preguntas frecuentes sobre el estilizado y la disposición de imágenes con CSS 
 
 
 Roundtrip (isolated) prompt used: 

@@ -1,18 +1,16 @@
 ---
-taskInputHash: ab5d0d98be556d82
+taskInputHash: 4d349d488ef23a8a
 title: Preguntas Frecuentes
-description: >-
-  Preguntas frecuentemente hechas sobre el estilo y la disposición de imágenes
-  con CSS
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: Preguntas frecuentes sobre el estilizado y la disposición de imágenes con CSS
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: es
 ---
-Algunas preguntas comunes relacionadas con el estilo y la disposición de imágenes con CSS incluyen:
+Algunas preguntas comunes relacionadas con el estilizado y disposición de imágenes con CSS incluyen:
 
-**1. ¿Cómo estableces el tamaño de una imagen en CSS?**
+**1. ¿Cómo ajustas el tamaño de una imagen en CSS?**
 
-Para establecer el tamaño de una imagen en CSS, puedes usar las propiedades `width` y `height`. Por ejemplo, para establecer el ancho de una imagen a 300 píxeles, puedes usar el siguiente código CSS:
+Para ajustar el tamaño de una imagen en CSS, puedes utilizar las propiedades `width` y `height`. Por ejemplo, para establecer el ancho de una imagen a 300 píxeles, puedes usar el siguiente código CSS:
 
 ```css
 img {
@@ -22,7 +20,7 @@ img {
 
 **2. ¿Cómo centras una imagen horizontal y verticalmente usando CSS?**
 
-Para centrar una imagen horizontal y verticalmente usando CSS, puedes usar las propiedades `display: flex`, `justify-content: center` y `align-items: center` en un contenedor que contenga la imagen. Por ejemplo, para centrar una imagen dentro de un elemento `div`, puedes usar el siguiente código CSS:
+Para centrar una imagen horizontal y verticalmente usando CSS, puedes utilizar `display: flex` con las propiedades `justify-content: center` y `align-items: center` en un contenedor que contiene la imagen. Por ejemplo, para centrar una imagen dentro de un elemento `div`, puedes usar el siguiente código CSS:
 
 ```css
 div {
@@ -32,14 +30,14 @@ div {
 }
 
 div img {
-  /* Opcional: establece un ancho máximo para la imagen */
+  /* Opcional: establecer un ancho máximo para la imagen */
   max-width: 100%;
 }
 ``` 
 
-**3. ¿Cómo haces una imagen responsiva usando CSS?**
+**3. ¿Cómo haces que una imagen sea responsiva usando CSS?**
 
-Para hacer una imagen responsiva usando CSS, puedes usar la propiedad `max-width: 100%` en la imagen. Esto asegurará que la imagen nunca exceda el ancho de su contenedor. Por ejemplo:
+Para hacer que una imagen sea responsiva usando CSS, puedes usar la propiedad `max-width: 100%` en la imagen. Esto asegurará que la imagen nunca exceda el ancho de su contenedor. Por ejemplo:
 
 ```css
 img {
@@ -59,14 +57,14 @@ img {
 }
 ``` 
 
-**5. ¿Cómo alineas imágenes una al lado de la otra usando CSS?**
+**5. ¿Cómo alineas imágenes lado a lado usando CSS?**
 
-Para alinear imágenes una al lado de la otra usando CSS, puedes usar la propiedad `display: inline-block` en las imágenes. Por ejemplo:
+Para alinear imágenes lado a lado usando CSS, puedes usar la propiedad `display: inline-block` en las imágenes. Por ejemplo:
 
 ```css
 img {
   display: inline-block;
-  /* Opcional: establece un margen entre las imágenes */
+  /* Opcional: establecer un margen entre las imágenes */
   margin-right: 10px;
 }
 ``` 
@@ -83,7 +81,7 @@ div {
 
 **7. ¿Cómo recortas una imagen usando CSS?**
 
-Para recortar una imagen usando CSS, puedes usar la propiedad `clip`. Por ejemplo:
+Para recortar una imagen usando CSS, puedes utilizar la propiedad `clip`. Por ejemplo:
 
 ```css
 img {
@@ -99,19 +97,19 @@ Para agregar un efecto hover a una imagen usando CSS, puedes usar la pseudo-clas
 
 ```css
 img {
-  /* Establece el estado inicial de la imagen */
+  /* Establecer el estado inicial de la imagen */
   opacity: 0.8;
 }
 
 img:hover {
-  /* Establece el estado de la imagen al pasar el cursor sobre ella */
+  /* Establecer el estado de la imagen al pasar el mouse sobre ella */
   opacity: 1;
 }
 ``` 
 
-**9. ¿Cómo controlas el espaciado entre imágenes usando CSS?**
+**9. ¿Cómo controlas el espacio entre imágenes usando CSS?**
 
-Para controlar el espaciado entre imágenes usando CSS, puedes usar la propiedad `margin`. Por ejemplo:
+Para controlar el espacio entre imágenes usando CSS, puedes utilizar la propiedad `margin`. Por ejemplo:
 
 ```css
 img {
@@ -123,7 +121,7 @@ Esto añadirá un margen de 10 píxeles a la derecha de cada imagen.
 
 **10. ¿Cómo creas una presentación de diapositivas de imágenes usando CSS?**
 
-Para crear una presentación de diapositivas de imágenes usando CSS, puedes usar la regla `@keyframes` para definir la animación y la propiedad `animation` para aplicarla a las imágenes. Por ejemplo:
+Para crear una presentación de diapositivas de imágenes usando CSS, puedes utilizar la regla `@keyframes` para definir la animación y la propiedad `animation` para aplicarla a las imágenes. Por ejemplo:
 
 ```css
 @keyframes slideshow {
@@ -132,8 +130,8 @@ Para crear una presentación de diapositivas de imágenes usando CSS, puedes usa
 }
 
 img {
-  /* Establece el estado inicial de las imágenes */
+  /* Establecer el estado inicial de las imágenes */
   opacity: 0;
-  /* Establece la duración y función de temporización de la animación */
+  /* Establecer la duración y la función de temporización de la animación */
   animation: slideshow
 ```

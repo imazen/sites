@@ -1,33 +1,35 @@
 ---
-taskInputHash: 7cf18adf7cb4e9fe
-title: Densitetsbeskrivare och srcset
-description: Exempel på att använda densitetsbeskrivare i `srcset`
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: 85cab9baecc154c2
+title: Densitetsbeskrivningar och srcset
+description: Exempel på att använda densitetsbeskrivningar i `srcset`
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: sv
 ---
-Srcset med densitetsbeskrivare erbjuder en enkel och effektiv metod för att leverera den mest lämpliga bilden till varje användares enhet, vilket förbättrar prestanda och användarupplevelse. Denna guide kommer att gå igenom grunderna för att använda srcset med densitetsbeskrivare och ge markup-exempel för din bekvämlighet.
+Srcset med densitetsbeskrivningar ger en enkel och effektiv metod för att tillhandahålla den mest lämpliga bilden till varje användares enhet, vilket förbättrar prestanda och användarupplevelse. Denna guide kommer att leda dig genom grunderna för att använda srcset med densitetsbeskrivningar och ge exempel på markup för din bekvämlighet.
 
-## Vad är Srcset med Densitetsbeskrivare?
+## Vad är Srcset med Densitetsbeskrivningar?
 
-Srcset är ett HTML-attribut som låter dig ange flera bildkällor för ett enda `<img>`-element. Densitetsbeskrivare (`x`) används tillsammans med srcset för att tillhandahålla bilder med olika upplösningar beroende på pixelupplösningen på användarens skärm.
+Srcset är ett HTML-attribut som är utformat för att låta dig ange flera bildkällor för ett enda `<img>`-element. Densitetsbeskrivningar (`x`) används tillsammans med srcset för att tillhandahålla bilder med olika upplösningar baserat på användarens skärmdisplayens pixeldensitet.
 
-## När ska man använda Srcset med Densitetsbeskrivare
+## När ska man Använda Srcset med Densitetsbeskrivningar
 
-Att använda srcset med densitetsbeskrivare är särskilt användbart när du vill:
-1. Servera högupplösta bilder till skärmar med hög DPI (t.ex. Retina-skärmar) samtidigt som lägre upplösta bilder serveras till standarddisplayer.
+Att använda srcset med densitetsbeskrivningar är särskilt användbart när du vill:
+
+1. Servera högupplösta bilder till hög-DPI-skärmar (t.ex. Retina-skärmar) samtidigt som du tillhandahåller bilder med lägre upplösning till standarddisplayer.
 2. Förbättra sidans prestanda genom att leverera den mest lämpliga bildstorleken till varje användares enhet.
 
-## Implementering av Srcset med Densitetsbeskrivare
+## Implementera Srcset med Densitetsbeskrivningar
 
-För att använda srcset med densitetsbeskrivare, följ dessa steg:
+För att använda srcset med densitetsbeskrivningar, följ dessa steg:
+
 1. Förbered dina bilder i olika upplösningar.
-2. Lägg till attributet `srcset` till `<img>`-elementet, inklusive bildkällorna och motsvarande densitetsbeskrivare.
-3. Lägg till attributet `sizes` (valfritt) för att specificera bildens storlek som den kommer att visas på skärmen.
+2. Lägg till `srcset`-attributet till `<img>`-elementet, inklusive bildkällorna och motsvarande densitetsbeskrivningar.
+3. Lägg till `sizes`-attributet (valfritt) för att specificera storleken på bilden så som den kommer att visas på skärmen.
 
-### Markup-exempel
+### Exempel på Markup
 
-Här är ett exempel på hur du implementerar srcset med densitetsbeskrivare i din markup:
+Här är ett exempel på hur du implementerar srcset med densitetsbeskrivningar i din markup:
 
 ```html
 <img src="example-image-1x.jpg"
@@ -36,8 +38,8 @@ Här är ett exempel på hur du implementerar srcset med densitetsbeskrivare i d
 ```
 
 Detta markup-exempel inkluderar:
-- **src** : Standardbildkällan som visas om webbläsaren inte stödjer srcset.
-- **srcset** : Listan över bildkällor och deras densitetsbeskrivare (1x, 2x, 3x). Webbläsaren kommer att välja den mest lämpliga bilden baserat på användarens skärm.
+- **src** : Den standardbildkälla som visas om webbläsaren inte stödjer srcset.
+- **srcset** : Listan över bildkällor och deras densitetsbeskrivningar (1x, 2x, 3x). Webbläsaren kommer att välja den mest lämpliga bilden baserat på användarens display.
 - **alt** : En beskrivning av bilden för tillgänglighetsändamål.
 
-Och det är allt! Du har framgångsrikt implementerat srcset med densitetsbeskrivare, vilket förbättrar din webbplats prestanda och användarupplevelse.
+Och det är allt! Du har framgångsrikt implementerat srcset med densitetsbeskrivningar, vilket förbättrar din webbplats prestanda och användarupplevelse.

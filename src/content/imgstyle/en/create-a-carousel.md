@@ -1,8 +1,8 @@
 ---
 title: Create a carousel
 description: How to create a carousel on a website
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 Here are the general steps to create an image carousel on a website:

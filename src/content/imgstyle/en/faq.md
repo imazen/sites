@@ -1,8 +1,8 @@
 ---
 title: FAQ
 description: Frequently asked questions regarding styling and laying out images with CSS
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 Some commonly asked questions related to styling and laying out images with CSS include:

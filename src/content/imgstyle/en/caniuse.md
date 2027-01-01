@@ -1,8 +1,10 @@
 ---
 title: Key Browser Features
-description: A comprehensive reference of browser compatibility for image-related HTML and CSS features
-date_published: '2024-03-20'
-date_modified: '2024-03-20'
+description: >-
+  A comprehensive reference of browser compatibility for image-related HTML and
+  CSS features
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 ## Core Responsive Images Features

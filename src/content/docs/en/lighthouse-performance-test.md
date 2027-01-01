@@ -1,8 +1,8 @@
 ---
 title: Test performance with Lighthouse
 description: Steps on how to test a website's performance using Lighthouse
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 How do you test your site’s performance with Lighthouse?

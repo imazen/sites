@@ -1,0 +1,220 @@
+---
+title: Modern CSS for Background Images
+description: Modern Solutions for Responsive Background Images in 2024
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
+Need a responsive hero image that works everywhere?
+
+```css
+.hero {
+  aspect-ratio: 21/9;
+  background-image: image-set(
+    url("https://i.zr.io/ri/i/sahara.jpg?w=1200") 1x,
+    url("https://i.zr.io/ri/i/sahara.jpg?w=2400") 2x
+  );
+  background-position: center;
+  background-size: cover;
+}
+```
+
+This is the basic setup. Need more? Here are some common scenarios:
+
+### Different Images for Mobile/Desktop
+```css
+.hero {
+  aspect-ratio: 1/1;
+  background-image: url("https://i.zr.io/ri/i/woman.jpg?w=800&mode=crop&width=1&height=1");
+}
+
+@media (min-width: 768px) {
+  .hero {
+    aspect-ratio: 21/9;
+    background-image: url("https://i.zr.io/ri/i/sahara.jpg?w=1200");
+  }
+}
+```
+
+### Overlay Text on Image
+```css
+.hero {
+  aspect-ratio: 21/9;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("https://i.zr.io/ri/i/sahara.jpg?w=1200");
+  background-size: cover;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+```
+
+### Full-Screen Background
+```css
+.fullscreen-bg {
+  background-image: url("https://i.zr.io/ri/i/santorini.jpg?w=1200");
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+```
+
+## Latest Features You Should Know
+
+### image-set() for Resolution Switching
+```css
+.hero {
+  /* Fallback for older browsers */
+  background-image: url("https://i.zr.io/ri/i/sahara.jpg?w=1200");
+  /* Latest browsers */
+  background-image: image-set(
+    url("https://i.zr.io/ri/i/sahara.jpg?w=1200") 1x,
+    url("https://i.zr.io/ri/i/sahara.jpg?w=2400") 2x
+  );
+}
+```
+
+### aspect-ratio for Smooth Loading
+```css
+.hero {
+  aspect-ratio: 21/9;
+  background-image: url("https://i.zr.io/ri/i/sahara.jpg?w=1200");
+  background-size: cover;
+}
+```
+
+### Container Queries for Component-based Design
+```css
+.card {
+  container-type: inline-size;
+}
+
+@container (min-width: 400px) {
+  .card-bg {
+    background-image: url("https://i.zr.io/ri/i/pearl-tower.jpg?w=800");
+  }
+}
+```
+
+## Performance Techniques
+
+1. **Use Appropriate Sizes**: Match image size to container size
+   ```css
+   /* For a container 800px wide */
+   .hero {
+     background-image: url("https://i.zr.io/ri/i/sahara.jpg?w=800");
+   }
+   ```
+
+2. **Use WebP with Fallback**
+   ```css
+   .hero {
+     background-image: url("https://i.zr.io/ri/i/sahara.jpg?w=1200&format=webp");
+   }
+   ```
+
+3. **Lazy Loading with Intersection Observer**
+   ```javascript
+   const lazyBackgrounds = document.querySelectorAll('.lazy-background');
+   
+   const observer = new IntersectionObserver((entries) => {
+     entries.forEach(entry => {
+       if (entry.isIntersecting) {
+         entry.target.style.backgroundImage = entry.target.dataset.background;
+         observer.unobserve(entry.target);
+       }
+     });
+   });
+   
+   lazyBackgrounds.forEach(bg => observer.observe(bg));
+   ```
+
+   ```css
+   .lazy-background {
+     background-image: none;
+     background-color: #f0f0f0; /* Placeholder color */
+   }
+   ```
+
+## Common Patterns
+
+### Parallax Effect (No JavaScript Required)
+```css
+.parallax {
+  background-image: url("https://i.zr.io/ri/i/glacier.jpg?w=1200");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+}
+```
+
+### Ken Burns Effect
+```css
+.ken-burns {
+  background-image: url("https://i.zr.io/ri/i/komodo-island.jpg?w=1200");
+  background-size: cover;
+  animation: kenburns 20s infinite;
+}
+
+@keyframes kenburns {
+  0% {
+    background-size: 100%;
+  }
+  50% {
+    background-size: 120%;
+  }
+  100% {
+    background-size: 100%;
+  }
+}
+```
+
+### Gradient Overlay Text Protection
+```css
+.text-protection {
+  background-image: linear-gradient(
+      to bottom,
+      transparent,
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("https://i.zr.io/ri/i/lake-town.jpg?w=1200");
+  background-size: cover;
+  color: white;
+}
+```
+
+## Browser Support (2024)
+
+- `image-set()`: Global support is above 95%
+- `aspect-ratio`: Global support is above 95%
+- Container queries: Global support is above 89%
+- `background-size: cover`: Global support is above 98%
+
+Always provide a basic background-image fallback before modern syntax to ensure broader compatibility.
+
+Remember: Background images are decorative. If the image contains meaningful content, use an `<img>` tag for better accessibility and SEO.
+
+{{The phrase "for modern solutions in 2024" seems a bit futuristic considering it is supposed to be guidance for styling in 2024. A potential correction could be using present tense to reflect current best practices in 2024.}}
+=====================
+
+Content prompt used: 
+Translate the following to Japanese, preserving all markdown formatting.
+        Don't translate html elements or URLs, but do change 'en' to 'ja' inside link addresses.
+        Inside code blocks, only translate comments
+
+Metadata prompt used: 
+Also carefully translate the title and description for the article; do not use &amp; or &lt; or &gt;
+1. Modern Background Image CSS
+ 2. Modern solutions for responsive background images in 2024
+
+Metadata returned1. モダンな背景画像CSS
+2. 2024年のレスポンシブ背景画像のためのモダンな解決策 
+
+
+Roundtrip (isolated) prompt used: 
+Translate the following technical documentation to english, preserving all markdown, code blocks, and links. After the translation, list any mistakes or clumsy phrasing or grammar inside brackets, such as Note that the term used here is not the technical term....

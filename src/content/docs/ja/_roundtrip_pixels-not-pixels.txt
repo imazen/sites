@@ -1,14 +1,23 @@
+---
+taskInputHash: e993cdcd4090a117
+title: px ≠ Pixels
+description: Device px ≠ Browser px ≠ Image px
+sidebar_sort_priority: 900
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
 ### Device Pixels ≠ Browser px ≠ Image px
 
-Thanks to Apple, CSS and HTML pixels (`px`) **almost always map to multiple device/printer pixels**. The devicePixelRatio of my phone is 3.875. [What about yours?](https://www.mydevice.io/)
+Thanks to Apple, CSS and HTML pixels (`px`) are **mostly mapped to multiple device/printer pixels**. The devicePixelRatio on my phone is 3.875. [What's yours?](https://whatismyviewport.com/)
 
-The devicePixelRatio of my desktop changes with browser zoom, but it's 1.5 by default (since `System > Display > Scale` is at 150%).
+The devicePixelRatio on desktops changes with browser zoom, but the default is 1.5 (my `System > Display > Scale` is ultimately 150%).
 
-Image files (except SVGs) are decoded into a grid of pixels. **Perfectly displaying image pixels in a 1:1 ratio with device pixels is annoyingly difficult, but with `srcset` you can get *pretty close***. If you need that perfect mapping for a legitimate reason, you can adjust the size of HTML elements after loading with a bit of JavaScript, but such forbidden techniques won't be revealed here.
+Image files (except SVGs) are decoded into a grid of pixels. **Displaying image pixels at a 1:1 ratio with device pixels perfectly is tricky, but you can get *quite close* by using `srcset`. Also, if there's a legitimate reason to require a truly perfect mapping, you can adjust the size of HTML elements post-load using a bit of JavaScript, though such forbidden techniques are not revealed here.
 
-> Other absolute [units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en/docs/Web/CSS/length) are defined by the number of CSS pixels, all pretending to be at 96dpi. Developers generally avoid absolute units and prefer using units derived from font size or viewport/container dimensions. If units don't match, layouts might break when users adjust magnification in `Accessibility > Text Size`, zoom the browser, or rotate the device. Needless to say, all these should be checked before shipping the site.
+> Other absolute [units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en/docs/Web/CSS/length) are defined based on the number of CSS pixels and behave as if everything is at 96dpi. It's common for developers to avoid absolute units because using units derived from font size or viewport/container dimensions is generally better. If a user adjusts the magnification of `Accessibility > Text Size`, zooms in a browser, or rotates a device, mismatched units can potentially break the layout. Not to mention, you should definitely try all of this before publishing your site.
 
-{{Note that the italicized phrase *pretty close* might be seen as informal.}}
+{{Note: The translation successfully maintains the technical terms and context initially provided in Japanese. The explanation and linking of device pixels to CSS pixels are clearly conveyed, preserving the technical context.}}
 =====================
 
 Content prompt used: 
@@ -22,7 +31,6 @@ Also carefully translate the title and description for the article; do not use &
  2. Device px ≠ browser px ≠ image px
 
 Metadata returned1. px ≠ ピクセル
-
 2. デバイスpx ≠ ブラウザpx ≠ 画像px 
 
 

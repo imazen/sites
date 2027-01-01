@@ -1,8 +1,10 @@
 ---
-title: 'Image Best Practices for 2024'
-description: 'Current best practices for responsive images, performance, and loading strategies'
-date_published: '2024-02-07'
-date_modified: '2024-02-07'
+title: Image Best Practices for 2024
+description: >-
+  Current best practices for responsive images, performance, and loading
+  strategies
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 ---
 
 **TL;DR: Use `loading="lazy"`, `decoding="async"`, specify dimensions to prevent layout shift, use `srcset` with multiple sizes, and serve WebP with JPEG fallback. That's 90% of what matters in 2024.**

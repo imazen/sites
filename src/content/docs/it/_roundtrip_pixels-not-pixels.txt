@@ -1,25 +1,23 @@
 ---
-title: |-
-  Title and Description of the Article; do not use & or < or >
-
-   px ≠ pixel
-description: Device pixels ≠ browser pixels ≠ image pixels
+taskInputHash: 6b714ff9a9f3c89d
+title: px ≠ pixel
+description: Device px ≠ browser px ≠ image px
 sidebar_sort_priority: 900
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-### Device pixels ≠ browser pixels ≠ image pixels
+### Device pixels ≠ browser px ≠ image px
 
-Thanks to Apple, CSS and HTML pixels (`px`) **almost always map to more than one device/printer pixel**. The devicePixelRatio on my phone is 3.875; [what's yours?](https://www.mydevice.io/)
+Thanks to Apple, CSS and HTML pixels (`px`) **almost always correspond to multiple device/printer pixels**. The devicePixelRatio on my phone is 3.875; [what's yours?](https://whatismyviewport.com/)
 
-On my desktop, the devicePixelRatio changes with the browser zoom, but by default it is 1.5 (my `System > Display > Scale` is at 150%, after all).
+The devicePixelRatio of my desktop changes with browser zoom, but by default it is 1.5 (my `System > Display > Scale` is 150%, after all).
 
-Image files (excluding SVGs) decode into a grid of pixels. **It is annoyingly difficult to get image pixels to display perfectly at a 1:1 ratio with device pixels - but with `srcset` you can get pretty close***, and a little JavaScript can adjust the HTML element size after loading if you have truly justified reasons for wanting that perfect mapping, although such forbidden arts will not be disclosed here.
+Image files (excluding SVG) decode into a grid of pixels. **It is incredibly difficult to ensure that image pixels display perfectly in a 1:1 ratio with device pixels - but with `srcset` you can get *pretty close***, and a bit of JavaScript can adjust the HTML element size after loading if you truly have justified reasons for that perfect mapping, though these forbidden arts will not be disclosed here.
 
-> Other absolute units [units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en/docs/Web/CSS/length) are defined in terms of the number of CSS pixels and pretend that everything is at 96dpi. Developers avoid absolute units because it is generally better to use units derived from font size or viewport/container sizes. Mismatched units can break a layout if the user adjusts their `Accessibility > Text size` multiplier, zooms the browser, or rotates the device. It goes without saying that you should do all these things before launching your site.
+> Other [absolute units (in, pc, pt, mm, cm, Q)](https://developer.mozilla.org/en/docs/Web/CSS/length) are defined in terms of the number of CSS pixels and pretend everything is at 96dpi. Developers avoid absolute units because it is generally better to use units derived from font size or viewport/container dimensions. Non-corresponding units can break a layout if the user adjusts the `Accessibility > Text Size` multiplier, zooms the browser, or rotates the device. Needless to say, you should do all these things before launching your site.
 
-{{No mistakes or clumsy phrasing were found.}}
+{{Note that the phrase "forbidden arts" may be considered informal and not suitable for all technical documentation contexts.}}
 =====================
 
 Content prompt used: 
@@ -32,10 +30,8 @@ Also carefully translate the title and description for the article; do not use &
 1. px ≠ pixels
  2. Device px ≠ browser px ≠ image px
 
-Metadata returnedTitolo e descrizione dell'articolo; non utilizzare & o < o >
-
-1. px ≠ pixel  
-2. I pixel del dispositivo ≠ i pixel del browser ≠ i pixel dell'immagine 
+Metadata returned1. px ≠ pixel  
+2. I px del dispositivo ≠ i px del browser ≠ i px dell'immagine 
 
 
 Roundtrip (isolated) prompt used: 

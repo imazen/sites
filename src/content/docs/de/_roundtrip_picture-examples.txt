@@ -1,14 +1,15 @@
 ---
+taskInputHash: e73a025d85dd88fc
 title: Examples of Using the `<picture>` Element
 description: >-
-  Provides examples of using the `<picture>` element for responsive images, artistic design, and different image formats.
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+  Provides examples of using the `<picture>` element for responsive images, art direction, and different image formats
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
 Here are some examples of using the `<picture>` element and their explanations:
 
-1. Example for responsive images:
+1. Example of responsive images:
 
 ```html
 <picture>
@@ -18,9 +19,9 @@ Here are some examples of using the `<picture>` element and their explanations:
 </picture>
 ```
 
-Explanation: In this example, the `<picture>` element is used to provide different image sources for various screen sizes. The `<source>` elements specify the different image sources using the "srcset" attribute and the "media" attribute to specify the conditions under which each source should be used. The `<img>` element is used as a fallback for older browsers or when the conditions specified in the `<source>` element are not met.
+Explanation: In this example, the `<picture>` element is used to provide different image sources for different screen sizes. The `<source>` elements specify the various image sources with the "srcset" attribute and the "media" attribute to specify the conditions under which each source should be used. The `<img>` element is used as a fallback for older browsers or when the conditions specified in the `<source>` elements are not met.
 
-2. Example for artistic design:
+2. Example of art direction:
 
 ```html
 <picture>
@@ -32,7 +33,7 @@ Explanation: In this example, the `<picture>` element is used to provide differe
 
 Explanation: In this example, the `<picture>` element is used to provide different image sources depending on the device's orientation. The `<source>` element with the "media" attribute set to "(orientation: landscape)" specifies an image source for wide screens, while the `<img>` element specifies an image source for portrait screens.
 
-3. Example for different image formats:
+3. Example of different image formats:
 
 ```html
 <picture>
@@ -44,19 +45,17 @@ Explanation: In this example, the `<picture>` element is used to provide differe
 </picture>
 ```
 
-Explanation: In this example, the `<picture>` element is used to provide different image sources for various image formats. The `<source>` elements specify different image sources using the "srcset" attribute and the "type" attribute to indicate the image format. The `<img>` element is used as a fallback for older browsers that do not support the `<picture>` element.
+Explanation: In this example, the `<picture>` element is used to provide different image sources depending on the image format. The `<source>` elements specify different image sources with the "srcset" attribute and the "type" attribute to specify the image format. The `<img>` element is used as a fallback for older browsers that do not support the `<picture>` element.
 
 ## Breakpoints
 
-In responsive design, breakpoints are used to define when the layout of a website or application should change based on the size of the viewport. Breakpoints are typically defined with media queries in CSS, which apply different styles based on screen width. These breakpoints can be used in conjunction with the `<picture>` element to provide different image sources for varying screen sizes.
+In responsive design, breakpoints are used to define when the layout of a website or application should change based on the size of the viewport. Breakpoints are typically defined using CSS media queries which apply different styles depending on the screen width. These breakpoints can be used in conjunction with the `<picture>` element to provide different image sources for different screen sizes.
 
-For example, in the first example mentioned above, we used the `media` attribute to specify the screen width under which each source should be used. If the screen width is greater than or equal to 768 pixels, the source `image-large.jpg` is used; if the screen width is greater than or equal to 480 pixels but less than 768 pixels, the source `image-medium.jpg` is used; and if the screen width is less than 480 pixels, the source `image-small.jpg` is used. This allows us to provide appropriately sized images for each device, reducing page load times and improving the user experience.
+For example, in the first example above, we used the `media` attribute to specify the screen width under which each source should be used. If the screen width is 768 pixels or more, the source `image-large.jpg` is used; if the screen width is 480 pixels or more but less than 768 pixels, the source `image-medium.jpg` is used; and if the screen width is less than 480 pixels, the source `image-small.jpg` is used. This enables us to provide appropriately sized images for each device, reducing page load times and enhancing the user experience.
 
-Breakpoints can be defined for any screen size, and multiple breakpoints can be used to create layouts that respond to a wide range of devices. By combining breakpoints with the `<picture>` element, you can create flexible and responsive designs that look great on any device.
+Breakpoints can be defined at any screen size, and multiple breakpoints can be used to create layouts that respond to a wide range of devices. By combining breakpoints with the `<picture>` element, you can create flexible and responsive designs that look great on any device.
 
----
-
-{{No mistakes found in the translation. The phrasing is clear and correct.}}
+{{No mistakes or awkward phrasing detected in the translation.}}
 =====================
 
 Content prompt used: 
@@ -69,8 +68,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Examples using <picture> element
  2. Provides examples using the <picture> element, for responsive images, art direction and different image formats
 
-Metadata returned1. Beispiele für die Verwendung des `<picture>`-Elements
-2. Bietet Beispiele für die Verwendung des `<picture>`-Elements, für responsive Bilder, künstlerische Gestaltung und unterschiedliche Bildformate. 
+Metadata returned1. Beispiele zur Verwendung des `<picture>`-Elements
+2. Bietet Beispiele zur Verwendung des `<picture>`-Elements für responsive Bilder, Kunstgestaltung und verschiedene Bildformate 
 
 
 Roundtrip (isolated) prompt used: 

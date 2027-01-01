@@ -1,14 +1,14 @@
 ---
-taskInputHash: 978f5d7ff0f30013
+taskInputHash: 3620aaed41a4f73b
 title: Complete CSS Reference
-description: Complete CSS reference and examples for image effects
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: A complete reference of CSS effects with examples
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Below is a comprehensive reference of CSS effects and borders you can apply to images, along with examples for each:
+This is a comprehensive reference of CSS effects and borders that can be applied to images, each with an example:
 
-1. **Border:** Add a border around the image.
+1. **Border:** Add a border to an image.
 
 ```css
 img {
@@ -16,7 +16,7 @@ img {
 }
 ```
 
-2. **Box Shadow:** Add a shadow around the image.
+2. **Box Shadow:** Add a shadow to an image.
 
 ```css
 img {
@@ -24,7 +24,7 @@ img {
 }
 ```
 
-3. **Opacity:** Adjust the transparency of the image.
+3. **Opacity:** Adjust the transparency of an image.
 
 ```css
 img {
@@ -32,7 +32,7 @@ img {
 }
 ```
 
-4. **Grayscale:** Convert the image to grayscale.
+4. **Grayscale:** Convert an image to grayscale.
 
 ```css
 img {
@@ -40,7 +40,7 @@ img {
 }
 ```
 
-5. **Sepia Effect:** Apply a sepia effect to the image.
+5. **Sepia Effect:** Apply a sepia effect to an image.
 
 ```css
 img {
@@ -48,7 +48,7 @@ img {
 }
 ```
 
-6. **Blur:** Make the image blurry.
+6. **Blur:** Blur an image.
 
 ```css
 img {
@@ -56,7 +56,7 @@ img {
 }
 ```
 
-7. **Brightness:** Adjust the brightness of the image.
+7. **Brightness:** Adjust the brightness of an image.
 
 ```css
 img {
@@ -64,7 +64,7 @@ img {
 }
 ```
 
-8. **Contrast:** Adjust the contrast of the image.
+8. **Contrast:** Adjust the contrast of an image.
 
 ```css
 img {
@@ -72,7 +72,7 @@ img {
 }
 ```
 
-9. **Hue Rotate:** Rotate the hue of the image.
+9. **Hue Rotate:** Rotate the hue of an image.
 
 ```css
 img {
@@ -80,7 +80,7 @@ img {
 }
 ```
 
-10. **Invert:** Invert the colors of the image.
+10. **Invert:** Invert the colors of an image.
 
 ```css
 img {
@@ -88,7 +88,7 @@ img {
 }
 ```
 
-11. **Saturation:** Adjust the saturation of the image.
+11. **Saturate:** Adjust the saturation of an image.
 
 ```css
 img {
@@ -96,7 +96,7 @@ img {
 }
 ```
 
-12. **Sepia Effect:** Apply a sepia effect to the image.
+12. **Sepia Effect:** Apply a sepia effect to an image. 
 
 ```css
 img {
@@ -104,7 +104,7 @@ img {
 }
 ```
 
-13. **Drop Shadow:** Add a drop shadow effect to the image.
+13. **Drop Shadow:** Add a drop shadow effect to an image.
 
 ```css
 img {
@@ -112,7 +112,7 @@ img {
 }
 ```
 
-14. **Transition:** Add a transition effect to the image.
+14. **Transition:** Add a transition effect to an image.
 
 ```css
 img {
@@ -123,7 +123,7 @@ img:hover {
 }
 ```
 
-15. **Animation:** Add an animation effect to the image.
+15. **Animation:** Add an animation effect to an image.
 
 ```css
 @keyframes slidein {
@@ -139,9 +139,9 @@ img {
 }
 ```
 
-These are just some examples of the many CSS effects and borders you can apply to images. Try different styles to create unique and eye-catching designs!
+These are just a few examples of the many CSS effects and borders that can be applied to images. Experiment with different styles to create unique and captivating designs!
 
-{{No note required regarding mistakes, as translation aligns correctly with original terms and syntax.}}
+{{Note: The phrase "Sepia Effect" is repeated in entries 5 and 12 without any differences.}}
 =====================
 
 Content prompt used: 
@@ -154,8 +154,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Full CSS reference
  2. Full CSS reference for effects, with examples
 
-Metadata returned1. 完整的 CSS 参考  
-2. 效果的完整 CSS 参考及示例 
+Metadata returned1. 完整的CSS参考
+2. CSS效果的完整参考，附带示例 
 
 
 Roundtrip (isolated) prompt used: 

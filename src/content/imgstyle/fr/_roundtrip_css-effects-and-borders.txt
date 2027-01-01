@@ -1,9 +1,9 @@
 ---
-taskInputHash: 5ab18803c007f43e
+taskInputHash: dad5e6f05c4b1d36
 title: CSS Effects and Borders
 description: How to add CSS effects and borders to an image
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
 To add CSS effects and borders to an image, you can follow these steps:  
@@ -12,7 +12,7 @@ To add CSS effects and borders to an image, you can follow these steps:
 
 ```css
 .my-image {
-  border: 2px solid black; /* Simple black border */
+  border: 2px solid black; /* Simple border */
 }
 ```
 
@@ -22,31 +22,31 @@ To add CSS effects and borders to an image, you can follow these steps:
 <img src="path/to/image.jpg" class="my-image">
 ```
 
-4. Customize the styles as needed. In addition to borders, you can apply a wide range of CSS effects to images, such as filters, opacity, transitions, and animations. Here are some CSS code examples that can be used to add effects to images:
+4. Customize the styles according to your needs. Besides borders, you can apply a wide range of CSS effects to images, such as filters, opacity, transitions, and animations. Here are some CSS code examples that can be used to add effects to images:
 
 ```css
-/* Add a drop shadow effect */
+/* Adds a drop shadow effect */
 .my-image {
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Drop shadow */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
-/* Add a grayscale filter effect */
+/* Adds a grayscale filter effect */
 .my-image {
-  filter: grayscale(100%); /* Grayscale filter */
+  filter: grayscale(100%);
 }
 
-/* Add a zoom effect on hover */
+/* Adds a zoom transition effect on hover */
 .my-image {
-  transition: transform 0.3s ease; /* Slow transition on scale */
+  transition: transform 0.3s ease;
 }
 .my-image:hover {
-  transform: scale(1.1); /* Enlarged to 110% */
+  transform: scale(1.1);
 }
 ```
 
-These are just a few examples of the many CSS effects and borders you can use to enhance your images. Experiment with different styles to find those that best fit your design.
+These are just a few examples of the many CSS effects and borders you can use to enhance your images. Experiment with different styles to find the ones that best fit your design.
 
-{{Note: There are no mistakes or clumsy phrasing in the translation. The translated text maintains the intended meaning and clarity.}}
+{{No mistakes or clumsy phrasing detected}}
 =====================
 
 Content prompt used: 

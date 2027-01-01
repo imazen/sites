@@ -1,20 +1,18 @@
 ---
-taskInputHash: 615e1c43ba733c5d
-title: Use of Width and Height
-description: Benefits of Using Width and Height Attributes in HTML Code
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+taskInputHash: b6bed20da009709d
+title: Use Width and Height
+description: Advantages of using width and height attributes in HTML code
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-Why should you insert width and height in HTML?
+Why should you include width and height in HTML?
 
-> It is recommended to insert the width and height attributes in HTML code for images because it helps the web browser know the size of the image before it is fully loaded. This allows the browser to reserve the appropriate amount of space on the web page for the image, thereby preventing content from shifting as the image loads.
+> It is recommended to include width and height attributes in HTML code for images because it helps the web browser know the size of the image before it is fully loaded. This allows the browser to reserve the appropriate amount of space on the web page for the image, preventing the content from shifting as the image loads.
 > 
-> Additionally, specifying the width and height attributes for images can also contribute to improving the overall performance of the web page. When a browser knows the size of an image in advance, it can more accurately calculate the amount of space needed to display the image and avoid unnecessary reflows or repaints of content during loading.
+> Furthermore, specifying width and height attributes for images can also help improve the overall performance of the web page. When a browser knows the size of an image in advance, it can more accurately calculate the amount of space needed to display the image and avoid unnecessary reflows or repaints of the content during loading.
 > 
-> In general, using the width and height attributes in HTML code for images can enhance the user experience by enabling faster content loading and reducing visual disturbances.
-
-{{No mistakes or clumsy phrasing were found in the translation.}}
+> In general, using width and height attributes in HTML code for images can enhance the user experience by making the content load faster and reducing visual glitches.
 =====================
 
 Content prompt used: 
@@ -27,8 +25,8 @@ Also carefully translate the title and description for the article; do not use &
 1. Use width and height
  2. Benefits of using width and height attributes in HTML code
 
-Metadata returned1. Utilizza larghezza e altezza
-2. Benefici dell'uso degli attributi di larghezza e altezza nel codice HTML 
+Metadata returned1. Usa larghezza e altezza 
+2. Vantaggi dell'uso degli attributi di larghezza e altezza nel codice HTML 
 
 
 Roundtrip (isolated) prompt used: 

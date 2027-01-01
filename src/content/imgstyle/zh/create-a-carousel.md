@@ -1,26 +1,28 @@
 ---
-taskInputHash: 5fe0f2957aca9e58
-title: 创建轮播图
+taskInputHash: f09b72daeb5658e0
+title: |-
+  同时仔细翻译文章的标题和描述；不要使用&或<或>
+   创建轮播图
 description: 如何在网站上创建轮播图
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: zh
 ---
-以下是在网站上创建图片轮播的常规步骤：
-1. 为您的图片轮播创建一个新的HTML文件。您可以将其命名为类似“carousel.html”。
-2. 在文件中添加HTML结构。通常包括带有标题和任何必要的CSS样式表的头部部分，以及可以添加实际轮播的主体部分。
-3. 使用`<div>`标签为轮播创建一个容器。给它一个ID或类，以便可以稍后进行样式设置。
-4. 在容器内，使用`<img>`标签添加单个图像元素。可以将源属性设置为图像文件路径或URL，并根据需要添加任何替代文本或说明。
-5. 使用`<button>`或`<a>`标签为轮播添加导航按钮。您需要为左箭头和右箭头各一个按钮或链接。
-6. 添加JavaScript代码使您的轮播功能化。您需要监听导航按钮上的单击事件，并相应地更新轮播的显示。可以使用DOM API或JavaScript库如jQuery或React来实现。
+以下是在网站上创建一个图片轮播图的一般步骤：
+1. 为您的图片轮播图创建一个新的HTML文件。您可以将其命名为“carousel.html”。
+2. 将HTML结构添加到文件中。这通常包括一个包含标题和任何必要CSS样式表的head部分，以及您将添加实际轮播图的body部分。
+3. 使用`<div>`标签为您的轮播图创建一个容器。为其提供一个ID或类，以便您可以稍后进行样式设计。
+4. 在容器内部，使用`<img>`标签添加各个图片元素。您可以将源属性设置为图片文件路径或URL，并根据需要添加任何alt文本或字幕。
+5. 使用`<button>`或`<a>`标签向轮播图添加导航按钮。您需要一个按钮或链接用于左箭头，另一个用于右箭头。
+6. 添加JavaScript代码使您的轮播图具有功能。您需要监听导航按钮上的点击事件，并相应地更新轮播图的显示。您可以使用DOM API或JavaScript库（如jQuery或React）来完成此操作。
 
-下面是一个使用jQuery创建简单图片轮播的示例代码：
+以下是使用jQuery创建简单图片轮播图的代码示例：
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
-	<title>我的图片轮播</title>
+	<title>我的图片轮播图</title>
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
 	<style>

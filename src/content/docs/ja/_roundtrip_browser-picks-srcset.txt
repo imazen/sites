@@ -1,28 +1,27 @@
 ---
-taskInputHash: 11d69e37a6905390
 title: How Browsers Select Images
-description: How the browser chooses an image listed in the srcset attribute
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: How browsers choose among images specified in the `srcset` attribute
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-How does a browser choose an image listed in the `srcset` attribute? Here, we provide a step-by-step example of specifying width and density to explain how the browser makes decisions based on the device and viewport.
+How do browsers select among images specified in the `srcset` attribute? Here is a step-by-step guide to how browsers determine their choice based on width and density specifications, as well as the device and viewport.
 
-- When using the `srcset` attribute in HTML, the browser employs a set of rules to select the most optimal image from the provided source list. These rules depend on both the display characteristics of the device (resolution, pixel density) and the viewport size. The `srcset` attribute can specify different images based on width (using the `w` descriptor) or pixel density (using the `x` descriptor). Let's examine each case with examples.
+- When using the HTML `srcset` attribute, browsers use a set of rules to select the best image from the provided list of sources. These rules depend on the display characteristics of the device (resolution, pixel density) and the size of the viewport. The `srcset` attribute allows different images to be specified based on either width (using the `w` descriptor) or pixel density (using the `x` descriptor). Let's look at each case with examples.
 
 1\. Width Descriptor (`w`):
 
-Assume the following `srcset` attribute:
+Consider the following `srcset` attribute.
 
 ```html
 <img src="example-small.jpg" srcset="example-small.jpg 400w, example-medium.jpg 800w, example-large.jpg 1600w" alt="Example Image">
 ```
 
-The browser follows these steps:
+Browsers follow these steps:
 
-a. Determine the device's DPR (Device Pixel Ratio). For example, a standard display has a DPR of 1, while a high-resolution (Retina) display has a DPR of 2 or more.
+a. Determine the device’s DPR (Device Pixel Ratio). For example, a standard display has a DPR of 1, while a high-resolution (Retina) display has a DPR of 2 or more.
 
-b. Calculate the effective width for each image in the `srcset`. Multiply the width descriptor by the DPR. For a device with a DPR of 1:
+b. Calculate the effective width of each image in the `srcset`. Multiply the width descriptor by the DPR. For a device with a DPR of 1:
 
 - example-small.jpg: 400 \* 1 = 400px
 
@@ -30,21 +29,21 @@ b. Calculate the effective width for each image in the `srcset`. Multiply the wi
 
 - example-large.jpg: 1600 \* 1 = 1600px
 
-c. Compare the effective widths with the viewport width. Assuming the viewport width is 420px, the browser selects the smallest image with an effective width greater than or equal to the viewport width. In this case, it selects `example-medium.jpg`.
+c. Compare the effective width to the viewport width. If the viewport width is 420px, the browser selects the smallest image that is equal to or greater than the viewport width. In this case, it selects `example-medium.jpg`.
 
 1\. Pixel Density Descriptor (`x`):
 
-Assume the following `srcset` attribute:
+Consider the following `srcset` attribute.
 
 ```html
 <img src="example-1x.jpg" srcset="example-1x.jpg 1x, example-2x.jpg 2x, example-3x.jpg 3x" alt="Example Image">
 ```
 
-The browser follows these steps:
+Browsers follow these steps:
 
-a. Determine the device's DPR (Device Pixel Ratio). For example, a standard display has a DPR of 1, while a high-resolution (Retina) display has a DPR of 2 or more.
+a. Determine the device’s DPR (Device Pixel Ratio). For example, a standard display has a DPR of 1, while a high-resolution (Retina) display has a DPR of 2 or more.
 
-b. Compare the `x` descriptors in the `srcset` with the device's DPR. In this case, there are three images with the following descriptors:
+b. Compare the device’s DPR to the `x` descriptor in the `srcset`. In this case, there are three images with the following descriptors:
 
 - example-1x.jpg: 1x
 
@@ -52,15 +51,16 @@ b. Compare the `x` descriptors in the `srcset` with the device's DPR. In this ca
 
 - example-3x.jpg: 3x
 
-c. Select the image with the `x` descriptor closest to the device's DPR. If the DPR is 1, the browser selects `example-1x.jpg`. If the DPR is 2, it selects `example-2x.jpg`, and so on.
+c. Select the image with the `x` descriptor closest to the device’s DPR. On a device with a DPR of 1, the browser selects `example-1x.jpg`, while on a device with a DPR of 2, it selects `example-2x.jpg`.
 
-It is also important to combine the `sizes` attribute with the `srcset` attribute to provide information on how the image should be displayed at different viewport widths. This is particularly effective when using the width descriptor (`w`). Here's an example:
+Additionally, when using the width descriptor (`w`), it is also important to use the `sizes` attribute in combination with the `srcset` attribute to provide information on how the image will be displayed across different viewport widths. Here is an example:
 
 ```html
-<img src="example-small.jpg" srcset="example-small.jpg 400w, example-medium.jpg 800w, example-large.jpg 1600w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw,
+<img src="example-small.jpg" srcset="example-small.jpg 400w, example-medium.jpg 800w, example-large.jpg 1600w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, ...">
 ```
 
-{{No mistakes or clumsy phrasing detected in the translation.}}
+{{No critical mistakes or clumsy phrases were noted.}}
+
 =====================
 
 Content prompt used: 
@@ -73,8 +73,8 @@ Also carefully translate the title and description for the article; do not use &
 1. How the browser chooses
  2. How the browser chooses between images listed in the srcset attribute
 
-Metadata returned1. ブラウザの選択方法  
-2. ブラウザがsrcset属性に記載された画像の中から選ぶ方法 
+Metadata returned1. ブラウザの選択方法
+2. ブラウザが`srcset`属性に指定された画像の中から選択する方法 
 
 
 Roundtrip (isolated) prompt used: 

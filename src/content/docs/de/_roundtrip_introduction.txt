@@ -1,42 +1,35 @@
 ---
-taskInputHash: e1935034e64d2c51
-title: srcset & `<img>` sizes
-description: An efficient and opinionated guide to responsive images for 2023
-sidebar_sort_priority: 1000
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
-lang: en
----
 
 **An efficient and opinionated guide to images for 2023**
 
-Check the sidebar for a deep dive. This is the quick reference to update `<img>` tags to support modern devices with all their various sizes and pixel densities. You should [know that pixels != pixels](/en/pixels-not-pixels) and `devicePixelRatio` is more around 3.875 than 1:1. Modern phones pretend to be 320-428px wide to improve readability (in CSS pixels), but have many device pixels per CSS pixel.
+Check the sidebar for the deep dive. This is the quick reference to update `<img>` tags to handle modern devices in all their various sizes and pixel densities. You should [know that pixels != pixels](/de/pixels-not-pixels) and `devicePixelRatio` often lies at 3.875 rather than 1:1. Modern phones pretend to be 320-428 pixels wide (in CSS pixels) for enhanced readability but possess many device pixels per CSS pixel.
 
-> If your image size never changes, no matter how narrow you make the browser window, you should use a [density descriptor](/en/density-descriptors) instead. This is often suitable for logos, icons, and buttons.
+> If your image size never changes, no matter how narrow you make your browser window, you should use a [density descriptor](/de/density-descriptors) instead. This is often appropriate for logos, icons, and buttons.
 
-Do you know your [breakpoints](/en/breakpoints)? You'll need these numbers to fine-tune the solution below - and at least the viewport width breakpoint where your main content area stops growing.
+Do you know your [breakpoints](/de/breakpoints)? You'll need these numbers to fine-tune the solution below - at least the viewport width breakpoint where the main content area stops growing.
 
 ### The simple method
 
 ```html
-<img src="img.jpg?w=480" 
-     srcset="img.jpg?format=webp&w=480 480w, 
-             img.jpg?format=webp&w=800 800w, 
-             img.jpg?format=webp&w=1200 1200w, 
-             img.jpg?format=webp&w=1600 1600w, 
-             img.jpg?format=webp&w=2000 2000w"
 
-     sizes="(max-width: 700px) 100vw, 800px" alt="Dog riding a bicycle" />
+<img src = "img.jpg?w=480" 
+        srcset="img.jpg?format=webp&w=480 480w, 
+                img.jpg?format=webp&w=800 800w, 
+                img.jpg?format=webp&w=1200 1200w, 
+                img.jpg?format=webp&w=1600 1600w, 
+                img.jpg?format=webp&w=2000 2000w"
 
-<!-- We have assumed that you have a breakpoint at 700px.
-     And that below this viewport width, this image occupies 100% of the width, but
-     when the viewport is larger, the image is limited to 800 CSS pixels. -->
+        sizes="(max-width: 700px) 100vw, 800px" alt="Dog riding bicycle" />
 
-<!-- This assumes you are using an RIAPI-compatible image server like Imageflow.
-     Creating image variants on-the-fly is crucial for developer satisfaction. -->
+<!-- We've assumed you have a breakpoint at 700 pixels. 
+      And that under this viewport width, this image takes up 100% of the width, but
+      when the viewport is larger, the image is limited to 800 CSS pixels -->
+
+<!-- This assumes you're using an RIAPI-compliant image server like Imageflow. 
+     On-the-fly production of image variants is essential for developer health. -->
 ```
 
-{{Note: The translation maintains technical accuracy and retains markdown and code blocks correctly. There could be German-specific terms such as "RIAPI-kompatiblen" which refers to Imageflow or similar image service, that don't have a direct English equivalent.}}
+{{No notable mistakes or clumsy phrasing were found in the original text.}}
 =====================
 
 Content prompt used: 
@@ -49,7 +42,7 @@ Also carefully translate the title and description for the article; do not use &
 1. srcset & <img> sizes 
  2. An Efficient and Opinionated Guide to Responsive Images for 2023
 
-Metadata returned1. srcset & `<img>` sizes
+Metadata returned1. srcset & `<img>` Größen  
 2. Ein effizienter und meinungsstarker Leitfaden zu responsiven Bildern für 2023 
 
 

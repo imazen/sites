@@ -1,46 +1,47 @@
 ---
-taskInputHash: f21b9e8f3b842e81
+taskInputHash: ef913a8d7055603a
 title: Breakpoints and Images
-description: Why some (but not all) breakpoints matter for your images
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: Why certain (but not all) breakpoints are important for your images
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
 ### Background
 
-Small screens and large displays require different layouts. For the purposes of `srcset` and `sizes`, we need to know when the layout changes.
+Small screens and large displays require different layouts. For `srcset` and `sizes`, we need to know when the layout changes.
 
-Web developers must decide what content to shrink, hide, or reposition on smaller screens—or more commonly, what to expand, display, or add on larger screens. They have very little information to work with. Is the user on a tablet or phone in landscape mode, or in a small browser window?
+Website developers must decide what to shrink, hide, or reposition on smaller screens, or more commonly, what to expand, display, or add on larger screens. They need to make decisions based on limited information. Is the user using a tablet or a phone in landscape mode, or a small browser window?
 
-We must choose an arbitrary viewport width to change the layout. This is called a **breakpoint**. It is an arbitrary CSS pixel ([not device pixels](/zh/pixels-not-pixels)). Polypane has a [great article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) about common breakpoints.
+We must choose an arbitrary viewport width to change the layout. This is called a **breakpoint**. It is an arbitrary number of CSS pixels ([not device pixels](/en/pixels-not-pixels)). Polypane has a [great article](https://polypane.app/blog/the-breakpoints-we-tested-in-2021-and-the-ones-to-test-in-2022/#the-breakpoints-to-develop-on-in-2023) about commonly used breakpoints.
 
-Some images (such as logos, icons, or buttons) might not be affected by these layout changes introduced by breakpoints (and are suited for [srcset density descriptors](/zh/density-descriptors)).
+Certain images, like logos, icons, or buttons, may not be affected by these layout changes caused by breakpoints (and can be used with [srcset density descriptors](/en/density-descriptors)).
 
-Primary content images will be constrained by the size of their container. Typically, the main content area of a page will be restricted to a certain width on the largest screens, i.e., `max-width`, but on smaller screens, the main content area will fill the entire viewport.
+Main content images will be constrained by the size of their container. Typically, the main content area of a page is constrained to a certain width on the largest screen widths, i.e., `max-width`, but on smaller screens, the main content area will fill the entire viewport.
 
-If you have multiple columns at certain breakpoints, calculating effective `sizes` rules becomes more challenging because the percentage of the viewport width occupied by an image will change.
+If multiple columns are present at some breakpoints, calculating effective size rules becomes more difficult because the percentage of viewport width that images occupy changes.
 
-### Easy Method
+### Simple Approach
 
-That said, don't think too much about it. You may be very satisfied with the following approximation:
+However, don't overthink this issue. The following approximate method may be entirely sufficient:
 
-1. At what size does the main column (or the image's container) stop growing? Before reaching that viewport width, we can use `100vw` for the image's `sizes` attribute to indicate that the image occupies 100% of the viewport width.
-2. What is the maximum width that container reaches? We can set it as a fixed `width` for everything else.
+1. At what size does the main column (or image container) stop growing? Before that viewport width, we can use `100vw` as the `sizes` attribute for images, to indicate that they occupy 100% of the viewport width.
+2. What is the maximum width that container can reach? We can set this as a fixed `width` for everything else.
 
-If your answer to question 1 is 700px, and your answer to question 2 is 800px, you can use the following `sizes` attribute:
+If your answer to the first is 700px, and the second is 800px, you could use the following `sizes` attribute:
 
 ```html
-<!-- These are CSS pixels, not device pixels or image pixels.-->
-<img [...] sizes="(max-width: 700px) 100vw, 800px"  />
+<!-- These are CSS pixels, not device pixels or image pixels. -->
+<img [...] sizes="(max-width: 700px) 100vw, 800px" />
 ```
 
-> You may think that the browser could handle all these calculations for us nicely based on the CSS. Unfortunately, browsers eagerly choose an image URL before the stylesheets are downloaded. Therefore, we have to do the calculations ourselves, and if we don't get them perfect, well, it's what they deserve.
+> You might think that browsers can handle all these calculations well for us based on CSS. Unfortunately, browsers are eager to select an image URL before the stylesheet is downloaded. So we have to do the calculations ourselves, and if they are not perfect, they suffer the consequences.
 
 ---
 
-{{Note that the term "sizes" was explained indirectly; it might be clearer if explicitly defined as an HTML attribute in the first mention.}}
-
-{{The phrase "it's what they deserve" in the last sentence might come across as harsh in professional documentation. It could be rephrased for a more neutral tone.}}
+Mistakes or Clumsy Phrasing:
+- {{Note that the translation correctly uses "layout changes" instead of a more technical term like "responsive design," which might be expected in a technical context.}}
+- {{In the "Simple Approach" section, "Before that viewport width" is slightly unclear; "for viewport widths less than this" may be a clearer rendering.}}
+- {{"Main content images" was assumed to mean images within the main content area; context makes this clear, but could be ambiguous otherwise.}}
 =====================
 
 Content prompt used: 

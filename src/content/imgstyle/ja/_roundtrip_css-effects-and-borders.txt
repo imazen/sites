@@ -1,15 +1,14 @@
 ---
-taskInputHash: a2b7e8bad48472ca
+taskInputHash: f03314eaba81abe6
 title: CSS Effects and Borders
-description: How to add CSS effects and borders to images
-date_published: '2025-02-07'
-date_modified: '2025-02-07'
+description: How to Add CSS Effects and Borders to an Image
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
 lang: en
 ---
-To add CSS effects and borders to images, you can use the following steps:
-
-1. Select the image element in your HTML code. This can be done by using an ID or class selector, or by directly selecting the `<img>` element.
-2. Define a CSS class or ID selector to apply the desired styles to the image. For instance, to create a simple border around the image, you can use the following code:
+To add CSS effects and borders to an image, follow these steps:
+1. Select the image element within your HTML code. You can use an ID or class selector to select it, or directly select the `<img>` element.
+2. Define a CSS class or ID selector to apply the desired style to the image. For instance, you can use the following code to create a simple border around the image:
 
 ```css
 .my-image {
@@ -23,20 +22,20 @@ To add CSS effects and borders to images, you can use the following steps:
 <img src="path/to/image.jpg" class="my-image">
 ```
 
-4. Customize the styles to match your preferences. Besides borders, you can apply a wide range of CSS effects to the image such as filters, opacity, transitions, and animations. Here are some examples of CSS code you can use to add effects to an image:
+4. Customize the style according to your preferences. In addition to borders, you can apply a wide range of CSS effects to the image, such as filters, opacity, transitions, and animations. Below are some examples of CSS code that you can use to add effects to an image:
 
 ```css
-/* Add a drop shadow effect */
+/* Add drop shadow effect */
 .my-image {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
-/* Add a grayscale filter effect */
+/* Add grayscale filter effect */
 .my-image {
   filter: grayscale(100%);
 }
 
-/* Add a zoom transition effect on hover */
+/* Add transition effect to zoom on hover */
 .my-image {
   transition: transform 0.3s ease;
 }
@@ -45,9 +44,9 @@ To add CSS effects and borders to images, you can use the following steps:
 }
 ```
 
-These are just a few of the many CSS effects and borders you can use to enhance your images. Experiment with different styles to find what works best for your design.
+These are just a few examples of the many CSS effects and borders you can use to enhance images. Try different styles to find the one that best fits your design.
 
-{{No mistakes or clumsy phrasing noted.}}
+{{No mistakes or clumsy phrasing detected.}}
 =====================
 
 Content prompt used: 
@@ -60,8 +59,8 @@ Also carefully translate the title and description for the article; do not use &
 1. CSS effects and borders
  2. How to add CSS effects and borders to an image
 
-Metadata returned1. CSS効果と境界線
-2. 画像にCSS効果と境界線を追加する方法 
+Metadata returned1. CSSエフェクトと枠線
+2. 画像にCSSエフェクトと枠線を追加する方法 
 
 
 Roundtrip (isolated) prompt used: 

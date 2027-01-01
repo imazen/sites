@@ -1,4 +1,12 @@
-Here is a complete reference for CSS effects and borders that you can apply to images, along with examples for each:
+---
+taskInputHash: 7bc16c5f20698c70
+title: Complete CSS Reference
+description: 'Complete CSS reference for effects, with examples'
+date_published: '2027-01-01'
+date_modified: '2027-01-01'
+lang: en
+---
+Here is a complete reference of CSS effects and borders that you can apply to images, along with examples for each:
 
 1. **Border:** Adds a border around the image.
 
@@ -8,7 +16,7 @@ img {
 }
 ```
 
-2. **Shadow:** Adds a shadow around the image.
+2. **Box Shadow:** Adds a shadow around the image.
 
 ```css
 img {
@@ -80,7 +88,7 @@ img {
 }
 ```
 
-11. **Saturation:** Adjusts the saturation of the image.
+11. **Saturate:** Adjusts the saturation of the image.
 
 ```css
 img {
@@ -96,7 +104,7 @@ img {
 }
 ```
 
-13. **Drop Shadow:** Adds a drop shadow effect to the image.
+13. **Drop-Shadow:** Adds a drop shadow effect to the image.
 
 ```css
 img {
@@ -131,12 +139,12 @@ img {
 }
 ```
 
-These are just a few examples of the many CSS effects and borders you can apply to images. Experiment with different styles to create unique and captivating designs!
+These are just a few examples of the many CSS effects and borders you can apply to images. Experiment with different styles to create unique and engaging designs!
 
-{{Translation Notes:
-1. "Ombra Drop" was translated to "Drop Shadow" which is the standard technical term in English.
-2. Point 12 "Sepia" is repeated unnecessarily; it is a duplicate.}}
-
+{{Mistakes or Clumsy Phrasing}}
+1. The term "Inverta" in the original might have been mistakenly translated as "Inverts" when referring to the "Invert" effect, correction is simply contextual.
+2. There's a duplicate entry for "Sepia" in both the original and translated version, which could confuse readers.
+3. The order structure of the elements was preserved, however, matching logical order or importance might improve understanding.
 =====================
 
 Content prompt used: 
